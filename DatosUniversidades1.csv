@@ -1,0 +1,2201 @@
+world_rank,institution,country,national_rank,quality_of_education,alumni_employment,quality_of_faculty,publications
+1,Harvard University,USA,1,7,9,1,1
+2,Massachusetts Institute of Technology,USA,2,9,17,3,12
+3,Stanford University,USA,3,17,11,5,4
+4,University of Cambridge,United Kingdom,1,10,24,4,16
+5,California Institute of Technology,USA,4,2,29,7,37
+6,Princeton University,USA,5,8,14,2,53
+7,University of Oxford,United Kingdom,2,13,28,9,15
+8,Yale University,USA,6,14,31,12,14
+9,Columbia University,USA,7,23,21,10,13
+10,"University of California, Berkeley",USA,8,16,52,6,6
+11,University of Chicago,USA,9,15,26,8,34
+12,Cornell University,USA,10,21,42,14,22
+13,University of Pennsylvania,USA,11,31,16,24,9
+14,University of Tokyo,Japan,1,32,19,31,8
+15,Johns Hopkins University,USA,12,34,77,20,11
+16,Swiss Federal Institute of Technology in Zurich,Switzerland,1,26,66,11,40
+17,Kyoto University,Japan,2,42,38,19,25
+18,Weizmann Institute of Science,Israel,1,4,101,22,101
+19,"University of California, Los Angeles",USA,13,62,59,23,3
+20,"University of California, San Diego",USA,14,61,101,15,10
+21,Rockefeller University,USA,15,1,101,16,101
+22,Hebrew University of Jerusalem,Israel,2,24,93,13,101
+23,New York University,USA,16,89,75,17,42
+24,"University of California, San Francisco",USA,17,101,101,21,19
+25,University of Wisconsin–Madison,USA,18,64,63,33,17
+26,University of Illinois at Urbana–Champaign,USA,19,82,101,18,35
+27,Duke University,USA,20,65,43,55,20
+28,Imperial College London,United Kingdom,3,84,73,35,26
+29,University of Texas Southwestern Medical Center,USA,21,19,101,32,101
+30,University of Texas at Austin,USA,22,101,78,27,41
+31,University College London,United Kingdom,4,35,101,45,27
+32,Osaka University,Japan,3,77,101,44,39
+33,Northwestern University,USA,23,101,32,101,24
+34,"University of Michigan, Ann Arbor",USA,24,68,60,101,2
+35,University of Toronto,Canada,1,101,101,34,7
+36,University of North Carolina at Chapel Hill,USA,25,101,86,56,31
+37,Washington University in St. Louis,USA,26,74,62,101,32
+38,University of Utah,USA,27,92,101,41,74
+39,University of Washington - Seattle,USA,28,101,101,40,5
+40,"University of California, Santa Barbara",USA,29,101,101,28,68
+41,McGill University,Canada,2,70,91,54,33
+42,"Purdue University, West Lafayette",USA,30,95,70,49,61
+43,Carnegie Mellon University,USA,31,30,81,26,101
+44,University of Southern California,USA,32,101,101,63,46
+45,"University of California, Davis",USA,33,79,101,92,23
+46,University of Colorado Boulder,USA,34,83,88,48,71
+47,"University of California, Irvine",USA,35,101,101,38,59
+48,University of Paris-Sud,France,1,48,101,25,73
+49,"University of Minnesota, Twin Cities",USA,36,101,101,85,18
+50,University of Arizona,USA,37,101,101,88,45
+51,Technion – Israel Institute of Technology,Israel,3,45,89,36,101
+52,"Ohio State University, Columbus",USA,38,101,101,83,30
+53,University of Rochester,USA,39,41,54,101,82
+54,École normale supérieure - Paris,France,2,3,61,77,101
+55,University of Florida,USA,40,101,101,96,29
+56,Tel Aviv University,Israel,4,97,101,51,72
+57,Rice University,USA,41,28,53,94,101
+58,Dartmouth College,USA,42,27,13,101,101
+59,Vanderbilt University,USA,43,80,72,101,50
+60,University of Edinburgh,United Kingdom,1,71,101,43,64
+61,École Polytechnique,France,3,47,3,101,101
+62,Boston University,USA,44,101,101,86,48
+63,Pierre-and-Marie-Curie University,France,4,54,101,84,36
+64,"Pennsylvania State University, University Park",USA,45,101,94,101,38
+65,University of Geneva,Switzerland,2,46,101,29,101
+66,Brown University,USA,46,49,37,65,101
+67,University of British Columbia,Canada,3,101,101,93,28
+68,"University of Maryland, College Park",USA,47,85,101,50,47
+69,Swiss Federal Institute of Technology in Lausanne,Switzerland,3,101,30,82,101
+70,Karolinska Institute,Sweden,1,51,101,42,84
+71,University of Pittsburgh - Pittsburgh Campus,USA,48,81,101,101,21
+72,Rutgers University-New Brunswick,USA,49,101,101,59,80
+73,"Texas A&M University, College Station",USA,50,101,101,46,58
+74,Nagoya University,Japan,4,56,101,69,101
+75,Seoul National University,South Korea,1,101,34,101,44
+76,University of Manchester,United Kingdom,5,101,101,75,52
+77,Sapienza University of Rome,Italy,1,101,101,30,70
+78,Case Western Reserve University,USA,51,33,101,101,96
+79,Tohoku University,Japan,5,53,101,101,49
+80,Arizona State University,USA,52,101,101,70,101
+81,Emory University,USA,53,101,97,101,54
+82,Ruprecht Karl University of Heidelberg,Germany,1,87,101,52,86
+83,Ludwig Maximilian University of Munich,Germany,2,90,101,90,60
+84,University of Virginia,USA,54,101,50,101,76
+85,Leiden University,Netherlands,1,88,101,76,81
+86,Tufts University,USA,55,60,41,101,101
+87,Georgia Institute of Technology,USA,56,101,67,101,79
+88,University of Zurich,Switzerland,4,101,101,80,101
+89,University of Helsinki,Finland,1,96,101,79,62
+90,Technical University of Munich,Germany,3,52,101,101,91
+91,University of Oslo,Norway,1,101,101,39,101
+92,University of Queensland,Australia,1,101,101,101,67
+93,University of Copenhagen,Denmark,1,101,101,60,85
+94,University of Sydney,Australia,2,101,101,101,56
+95,Williams College,USA,57,18,15,101,101
+96,University of Texas MD Anderson Cancer Center,USA,58,101,101,101,95
+97,University of Nottingham,United Kingdom,6,101,101,87,101
+98,University of Bristol,United Kingdom,7,101,101,78,75
+99,Utrecht University,Netherlands,2,100,101,101,65
+100,Mines ParisTech,France,5,44,4,101,101
+1,Harvard University,USA,1,1,1,1,1
+2,Stanford University,USA,2,11,2,4,6
+3,University of Oxford,United Kingdom,1,7,12,10,11
+4,Massachusetts Institute of Technology,USA,3,2,16,2,16
+5,University of Cambridge,United Kingdom,2,3,15,5,9
+6,Columbia University,USA,4,13,8,9,13
+7,"University of California, Berkeley",USA,5,6,28,6,8
+8,Princeton University,USA,6,4,14,3,58
+9,University of Chicago,USA,7,9,19,8,37
+10,Yale University,USA,8,10,25,13,20
+11,California Institute of Technology,USA,9,5,101,7,38
+12,University of Pennsylvania,USA,10,22,5,25,10
+13,Cornell University,USA,11,12,23,18,21
+14,University of Tokyo,Japan,1,17,3,32,14
+15,Kyoto University,Japan,2,32,17,14,28
+16,"University of California, Los Angeles",USA,12,38,35,12,5
+17,Johns Hopkins University,USA,13,23,96,21,4
+18,Swiss Federal Institute of Technology in Zurich,Switzerland,1,16,60,11,40
+19,New York University,USA,14,37,31,16,41
+20,"University of California, San Diego",USA,15,33,101,19,15
+21,Hebrew University of Jerusalem,Israel,1,15,101,15,101
+22,"University of California, San Francisco",USA,16,101,101,22,23
+23,University of Wisconsin–Madison,USA,17,31,55,33,19
+24,University of Illinois at Urbana–Champaign,USA,18,65,101,20,33
+25,Duke University,USA,19,89,42,46,22
+26,University of Texas at Austin,USA,20,101,56,24,46
+27,Imperial College London,United Kingdom,3,101,92,35,17
+28,Northwestern University,USA,21,101,21,101,27
+29,University of Toronto,Canada,1,91,81,34,2
+30,University College London,United Kingdom,4,24,101,49,12
+31,University of Washington - Seattle,USA,22,101,101,41,7
+32,"University of Michigan, Ann Arbor",USA,23,35,27,101,3
+33,Weizmann Institute of Science,Israel,2,18,101,23,101
+34,University of North Carolina at Chapel Hill,USA,24,101,101,60,30
+35,Osaka University,Japan,3,77,91,44,55
+36,University of Paris-Sud,France,1,26,101,26,73
+37,"University of California, Santa Barbara",USA,25,101,101,28,89
+38,"Purdue University, West Lafayette",USA,26,95,39,52,71
+39,University of Southern California,USA,27,101,99,56,56
+40,Seoul National University,South Korea,1,101,13,101,48
+41,University of Colorado Boulder,USA,28,82,84,38,75
+42,University of Utah,USA,29,101,101,42,93
+43,Rutgers University-New Brunswick,USA,30,101,101,48,43
+44,"University of Minnesota, Twin Cities",USA,31,101,101,87,18
+45,University of Edinburgh,United Kingdom,5,47,101,45,52
+46,University of Texas Southwestern Medical Center,USA,32,46,101,29,101
+47,McGill University,Canada,2,54,62,59,34
+48,Pierre-and-Marie-Curie University,France,2,19,101,84,31
+49,Rockefeller University,USA,33,55,101,17,101
+50,"Pennsylvania State University, University Park",USA,34,101,72,101,29
+51,Carnegie Mellon University,USA,35,30,101,27,101
+52,"Ohio State University, Columbus",USA,36,101,101,86,32
+53,"University of California, Davis",USA,37,60,101,94,26
+54,Boston University,USA,38,101,69,88,54
+55,University of Florida,USA,39,101,101,98,35
+56,University of Geneva,Switzerland,2,52,101,30,101
+57,Tel Aviv University,Israel,3,84,101,54,83
+58,University of British Columbia,Canada,3,101,101,95,25
+59,"University of Maryland, College Park",USA,40,79,101,53,49
+60,Karolinska Institute,Sweden,1,101,101,47,64
+61,Vanderbilt University,USA,41,101,101,101,53
+62,Sapienza University of Rome,Italy,1,101,101,31,76
+63,Washington University in St. Louis,USA,42,101,101,101,36
+64,École normale supérieure - Paris,France,3,8,101,57,101
+65,"University of California, Irvine",USA,43,101,101,39,69
+66,Technion – Israel Institute of Technology,Israel,4,50,101,36,101
+67,Ludwig Maximilian University of Munich,Germany,1,62,101,92,67
+68,University of Copenhagen,Denmark,1,101,101,63,42
+69,University of Pittsburgh - Pittsburgh Campus,USA,44,80,101,101,24
+70,Keio University,Japan,4,101,6,101,101
+71,University of Virginia,USA,45,101,24,101,88
+72,University of Manchester,United Kingdom,6,101,101,76,47
+73,Arizona State University,USA,46,101,101,73,101
+74,University of Zurich,Switzerland,3,101,101,82,59
+75,King's College London,United Kingdom,7,41,101,101,45
+76,University of Rochester,USA,47,63,80,101,101
+77,Brown University,USA,48,59,52,67,101
+78,University of Arizona,USA,49,101,101,90,60
+79,Ruprecht Karl University of Heidelberg,Germany,2,73,101,55,82
+80,"Texas A&M University, College Station",USA,50,101,101,50,72
+81,University of Oslo,Norway,1,101,101,40,101
+82,Dartmouth College,USA,51,45,20,101,101
+83,Swiss Federal Institute of Technology in Lausanne,Switzerland,4,101,101,85,101
+84,Utrecht University,Netherlands,1,101,101,101,39
+85,Indiana University - Bloomington,USA,52,101,48,101,50
+86,École Polytechnique,France,4,101,4,101,101
+87,National University of Singapore,Singapore,1,101,101,101,44
+88,University of Texas MD Anderson Cancer Center,USA,53,101,101,101,90
+89,Stony Brook University,USA,54,101,101,68,101
+90,Lomonosov Moscow State University,Russia,1,14,101,51,101
+91,Nagoya University,Japan,5,72,101,71,101
+92,University of Sydney,Australia,1,101,101,101,61
+93,Emory University,USA,55,101,101,101,66
+94,Rice University,USA,56,51,101,97,101
+95,Tohoku University,Japan,6,43,101,101,65
+96,Australian National University,Australia,2,101,101,43,101
+97,University of Alberta,Canada,4,101,101,101,68
+98,University of Helsinki,Finland,1,69,101,81,74
+99,Paris Diderot University - Paris 7,France,5,28,101,72,101
+100,Georgia Institute of Technology,USA,57,101,85,101,97
+1,Harvard University,USA,1,1,1,1,1
+2,Stanford University,USA,2,11,2,4,5
+3,Massachusetts Institute of Technology,USA,3,3,11,2,15
+4,University of Cambridge,United Kingdom,1,2,10,5,10
+5,University of Oxford,United Kingdom,2,7,12,10,11
+6,Columbia University,USA,4,13,8,9,14
+7,"University of California, Berkeley",USA,5,4,22,6,7
+8,University of Chicago,USA,6,10,14,8,17
+9,Princeton University,USA,7,5,16,3,70
+10,Yale University,USA,8,9,25,11,18
+11,Cornell University,USA,9,12,18,19,23
+12,California Institute of Technology,USA,10,6,303,7,48
+13,University of Tokyo,Japan,1,17,3,33,12
+14,University of Pennsylvania,USA,11,21,4,26,8
+15,"University of California, Los Angeles",USA,12,27,27,12,6
+16,Kyoto University,Japan,2,30,23,15,27
+17,New York University,USA,13,33,21,17,49
+18,Swiss Federal Institute of Technology in Zurich,Switzerland,1,16,105,13,42
+19,Johns Hopkins University,USA,14,24,75,18,4
+20,"University of California, San Diego",USA,15,32,478,20,16
+21,"University of Michigan, Ann Arbor",USA,16,29,19,131,3
+22,Hebrew University of Jerusalem,Israel,1,15,255,16,114
+23,Northwestern University,USA,17,151,13,105,28
+24,Seoul National University,South Korea,1,355,9,210,38
+25,University of Wisconsin–Madison,USA,18,31,28,34,21
+26,Duke University,USA,19,65,30,49,22
+27,"University of California, San Francisco",USA,20,355,478,23,24
+28,University of Illinois at Urbana–Champaign,USA,21,34,80,21,36
+29,University of Texas at Austin,USA,22,92,39,24,51
+30,University College London,United Kingdom,3,20,406,52,13
+31,University of Toronto,Canada,1,71,45,35,2
+32,University of Washington - Seattle,USA,23,89,107,46,9
+33,Rutgers University-New Brunswick,USA,24,91,33,31,52
+34,Keio University,Japan,3,271,5,210,299
+35,École normale supérieure - Paris,France,1,8,478,59,362
+36,École Polytechnique,France,2,150,6,208,323
+37,Rockefeller University,USA,25,72,478,14,347
+38,Weizmann Institute of Science,Israel,2,18,478,22,233
+39,Imperial College London,United Kingdom,4,121,98,38,20
+40,Waseda University,Japan,4,355,7,210,391
+41,University of Virginia,USA,26,194,17,117,93
+42,McGill University,Canada,2,45,32,60,35
+43,Osaka University,Japan,5,69,36,48,43
+44,Dartmouth College,USA,27,46,15,210,246
+45,University of North Carolina at Chapel Hill,USA,28,179,86,61,32
+46,"Pennsylvania State University, University Park",USA,29,226,42,65,33
+47,"Ohio State University, Columbus",USA,30,93,65,81,30
+48,Lomonosov Moscow State University,Russia,1,14,210,50,264
+49,"University of Minnesota, Twin Cities",USA,31,61,159,83,19
+50,University of Paris-Sud,France,3,26,410,25,69
+51,University of Southern California,USA,32,148,74,43,59
+52,"Purdue University, West Lafayette",USA,33,81,52,54,72
+53,University of Pittsburgh - Pittsburgh Campus,USA,34,76,195,210,25
+54,Carnegie Mellon University,USA,35,25,219,27,207
+55,Peking University,China,1,355,35,210,65
+56,University of Edinburgh,United Kingdom,5,42,131,36,54
+57,"University of California, Davis",USA,36,47,192,90,29
+58,Washington University in St. Louis,USA,37,96,145,112,39
+59,University of Florida,USA,38,212,299,95,34
+60,"University of California, Santa Barbara",USA,39,124,252,28,105
+61,University of British Columbia,Canada,3,85,298,92,26
+62,University of Utah,USA,40,88,91,45,99
+63,University of Colorado Boulder,USA,41,75,56,41,97
+64,University of Notre Dame,USA,42,197,20,150,241
+65,National Taiwan University,Taiwan,1,113,24,210,46
+66,University of Texas Southwestern Medical Center,USA,43,50,478,29,127
+67,Boston University,USA,44,291,47,84,60
+68,Pierre-and-Marie-Curie University,France,4,36,431,86,31
+69,University of Manchester,United Kingdom,6,98,73,74,41
+70,University of Arizona,USA,45,99,62,87,67
+71,Vanderbilt University,USA,46,108,90,113,58
+72,Tohoku University,Japan,6,40,241,210,56
+73,Karolinska Institute,Sweden,1,126,478,37,55
+74,National University of Singapore,Singapore,1,355,99,210,37
+75,University of Geneva,Switzerland,2,48,151,30,121
+76,"University of Maryland, College Park",USA,47,63,198,51,57
+77,University of Rochester,USA,48,60,50,116,112
+78,Emory University,USA,49,355,97,210,66
+79,University of Copenhagen,Denmark,1,111,143,63,44
+80,"University of California, Irvine",USA,50,217,478,42,76
+81,Brown University,USA,51,56,46,67,123
+82,Ludwig Maximilian University of Munich,Germany,1,43,156,91,64
+83,Georgia Institute of Technology,USA,52,123,77,210,104
+84,Tufts University,USA,53,68,43,178,164
+85,University of Zurich,Switzerland,3,110,404,82,47
+86,Tel Aviv University,Israel,3,74,122,56,95
+87,Tsinghua University,China,2,294,63,210,79
+88,Utrecht University,Netherlands,1,102,181,101,40
+89,Ruprecht Karl University of Heidelberg,Germany,2,57,426,58,68
+90,King's College London,United Kingdom,7,28,173,114,84
+91,Sapienza University of Rome,Italy,1,66,178,32,78
+92,Kyushu University,Japan,7,355,41,210,135
+93,Swiss Federal Institute of Technology in Lausanne,Switzerland,4,355,130,80,126
+94,Katholieke Universiteit Leuven,Belgium,1,355,225,210,53
+95,University of Sydney,Australia,1,127,158,162,50
+96,Tokyo Institute of Technology,Japan,8,208,48,119,150
+97,University of Melbourne,Australia,2,136,101,210,45
+98,University of Bonn,Germany,3,23,275,70,156
+99,Technical University of Munich,Germany,4,38,138,173,106
+100,Royal Institute of Technology,Sweden,2,185,26,106,223
+101,Erasmus University Rotterdam,Netherlands,2,355,66,184,88
+102,Case Western Reserve University,USA,54,44,208,189,134
+103,University of Alberta,Canada,4,163,144,148,61
+104,University of Texas MD Anderson Cancer Center,USA,55,355,478,136,92
+105,"Texas A&M University, College Station",USA,56,328,94,53,73
+106,Arizona State University,USA,57,355,478,72,141
+107,Yonsei University,South Korea,2,355,61,210,143
+108,Rice University,USA,58,54,313,94,252
+109,Technion – Israel Institute of Technology,Israel,4,41,221,39,180
+110,University of Helsinki,Finland,1,53,478,77,80
+111,University of Oslo,Norway,1,139,266,44,108
+112,Michigan State University,USA,59,112,214,210,85
+113,Indiana University - Bloomington,USA,60,211,38,175,166
+114,University of the Witwatersrand,South Africa,1,79,29,169,456
+115,University of Queensland,Australia,3,265,295,134,75
+116,Lund University,Sweden,3,132,478,165,81
+117,Leiden University,Netherlands,3,107,478,78,82
+118,Georgetown University,USA,61,146,37,210,295
+119,Aarhus University,Denmark,2,292,188,107,90
+120,University of Barcelona,Spain,1,355,207,210,63
+121,Baylor College of Medicine,USA,62,355,478,210,111
+122,University of Amsterdam,Netherlands,4,182,438,204,74
+123,University of Bristol,United Kingdom,8,177,242,76,87
+124,Uppsala University,Sweden,4,62,336,111,94
+125,University of Iowa,USA,63,223,184,163,103
+126,Stony Brook University,USA,64,170,478,68,161
+127,University of Groningen,Netherlands,5,293,265,190,71
+128,Korea Advanced Institute of Science and Technology (KAIST),South Korea,3,355,85,210,186
+129,Radboud University Nijmegen,Netherlands,6,118,155,210,91
+130,Korea University,South Korea,4,355,58,210,182
+131,University of São Paulo,Brazil,1,302,70,210,62
+132,Nagoya University,Japan,9,67,356,69,119
+133,University of Colorado Denver,USA,65,355,478,131,140
+134,University of Montreal,Canada,5,309,460,210,77
+135,Albert Ludwig University of Freiburg,Germany,5,137,113,187,155
+136,Ghent University,Belgium,2,115,282,139,89
+137,University of Glasgow,United Kingdom,9,219,112,210,118
+138,University of Miami,USA,66,355,152,210,159
+139,Université libre de Bruxelles,Belgium,3,165,167,57,221
+140,Paris Diderot University - Paris 7,France,5,117,478,73,107
+141,McMaster University,Canada,6,210,271,159,128
+142,University of Birmingham,United Kingdom,10,58,119,198,116
+143,University of Texas at Dallas,USA,67,355,244,210,219
+144,VU University Amsterdam,Netherlands,7,355,398,210,83
+145,Wake Forest University,USA,68,242,59,210,251
+146,University of Southampton,United Kingdom,11,315,81,210,115
+147,University of Nottingham,United Kingdom,12,128,148,85,113
+148,Nanyang Technological University,Singapore,2,355,478,210,110
+149,University of New South Wales,Australia,4,172,114,210,100
+150,Osaka City University,Japan,10,19,320,210,460
+151,University of Leeds,United Kingdom,13,84,93,210,132
+152,Western University (The University of Western Ontario),Canada,7,355,49,210,154
+153,Kobe University,Japan,11,22,362,96,349
+154,University of Basel,Switzerland,5,77,222,66,168
+155,University of Hong Kong,Hong Kong,1,272,116,210,98
+156,Indiana University-Purdue University Indianapolis,USA,69,355,424,210,195
+157,Humboldt University of Berlin,Germany,6,275,478,110,117
+158,Free University of Berlin,Germany,7,94,478,119,122
+159,University of Tübingen,Germany,8,64,478,102,158
+160,Australian National University,Australia,5,186,377,47,137
+161,Goethe University Frankfurt,Germany,9,105,291,62,175
+162,University of Houston,USA,70,355,40,210,315
+163,"University of California, Santa Cruz",USA,71,160,478,99,239
+164,University of Alabama at Birmingham,USA,72,355,478,210,139
+165,Icahn School of Medicine at Mount Sinai,USA,73,355,478,210,169
+166,University of Calgary,Canada,8,355,89,210,147
+167,Mines ParisTech,France,6,249,31,165,980
+168,University of Gothenburg,Sweden,5,248,321,71,177
+169,University of Göttingen,Germany,10,39,174,172,172
+170,Monash University,Australia,6,277,134,210,96
+171,Southern Methodist University,USA,74,157,34,210,632
+172,Yeshiva University,USA,75,174,478,210,188
+173,University of South Florida - Tampa,USA,76,355,284,210,242
+174,Hanyang University,South Korea,5,355,69,210,292
+175,Oregon Health & Science University,USA,77,355,478,119,191
+176,University of Strasbourg,France,7,59,478,55,190
+177,University of Cincinnati,USA,78,305,132,210,145
+178,University of Sheffield,United Kingdom,14,131,257,190,124
+179,University of Hamburg,Germany,11,304,146,126,152
+180,George Washington University,USA,79,176,53,210,312
+181,University of Milan,Italy,2,162,467,178,109
+182,Iowa State University,USA,80,273,190,109,142
+183,"University of Maryland, Baltimore",USA,81,355,478,210,125
+184,University of Padua,Italy,3,278,478,210,101
+185,University of New Mexico,USA,82,355,478,210,227
+186,Pohang University of Science and Technology,South Korea,6,355,478,210,279
+187,Stockholm University,Sweden,6,184,106,183,202
+188,Hokkaido University,Japan,12,260,378,126,138
+189,Fudan University,China,3,355,126,210,120
+190,University of Sussex,United Kingdom,15,138,218,40,368
+191,Université catholique de Louvain,Belgium,4,355,269,103,179
+192,Wayne State University,USA,83,355,186,210,187
+193,University of Massachusetts Medical School,USA,84,355,478,136,288
+194,University of Lausanne,Switzerland,6,95,338,210,237
+195,Shanghai Jiao Tong University,China,4,325,149,210,102
+196,University of Missouri–Columbia,USA,85,243,96,97,220
+197,Technical University of Denmark,Denmark,3,339,478,195,240
+198,Complutense University of Madrid,Spain,2,86,55,206,213
+199,University of Cologne,Germany,12,355,109,194,215
+200,"Trinity College, Dublin",Ireland,1,319,68,193,301
+201,University of Bern,Switzerland,7,166,478,205,167
+202,Chinese University of Hong Kong,Hong Kong,2,90,478,88,171
+203,University of Kansas,USA,86,216,83,210,209
+204,Sungkyunkwan University,South Korea,7,355,191,210,206
+205,University of Vienna,Austria,1,200,160,100,225
+206,Zhejiang University,China,5,355,293,210,86
+207,University of Georgia,USA,87,104,193,169,176
+208,University of Massachusetts Amherst,USA,88,199,118,154,194
+209,Cardiff University,United Kingdom,16,306,183,135,183
+210,University of Münster,Germany,13,114,456,171,173
+211,University of Liverpool,United Kingdom,17,159,248,200,149
+212,University of Ottawa,Canada,9,355,287,210,185
+213,University of Erlangen-Nuremberg,Germany,14,222,478,210,170
+214,Queen Mary University of London,United Kingdom,18,133,348,210,231
+215,Karlsruhe Institute of Technology,Germany,15,343,170,122,193
+216,Louisiana State University - Baton Rouge,USA,89,256,179,210,162
+217,Nanjing University,China,6,331,447,210,148
+218,University of Illinois at Chicago,USA,90,355,416,210,131
+219,University of Bologna,Italy,4,342,319,210,130
+220,University of Manitoba,Canada,10,149,84,150,257
+221,Joseph Fourier University,France,8,181,478,210,136
+222,"University of California, Riverside",USA,91,228,478,210,199
+223,Julius-Maximilian's University of Würzburg,Germany,16,100,407,164,216
+224,Aix-Marseille University,France,9,220,472,210,129
+225,University of Western Australia,Australia,7,145,397,140,165
+226,Laval University,Canada,11,285,296,210,212
+227,"University of Tennessee, Knoxville",USA,92,300,117,210,192
+228,North Carolina State University,USA,93,245,194,210,151
+229,Newcastle University,United Kingdom,19,355,250,210,200
+230,Claude Bernard University Lyon 1,France,10,355,478,210,133
+231,University of Turin,Italy,5,311,471,159,214
+232,University of Kiel,Germany,17,180,396,192,236
+233,University of Connecticut,USA,94,282,402,210,160
+234,Tulane University,USA,95,298,92,210,363
+235,University of Oklahoma - Norman Campus,USA,96,355,124,210,238
+236,Brandeis University,USA,97,49,311,79,527
+237,Dresden University of Technology,Germany,18,355,478,210,218
+238,RWTH Aachen University,Germany,19,346,286,122,197
+239,University of Texas Health Science Center at San Antonio,USA,98,355,478,210,314
+240,Virginia Commonwealth University,USA,99,355,428,145,263
+241,University of Montpellier 2,France,11,355,358,165,174
+242,Dalian University of Technology,China,7,355,67,210,326
+243,Rensselaer Polytechnic Institute,USA,100,120,121,210,375
+244,Paul Sabatier University - Toulouse III,France,12,355,478,210,153
+245,Paris Descartes University,France,13,202,478,210,189
+246,National Cheng Kung University,Taiwan,2,355,60,210,157
+247,University of Delaware,USA,101,297,386,126,265
+248,Vrije Universiteit Brussel,Belgium,5,73,478,210,271
+249,Johannes Gutenberg University of Mainz,Germany,20,355,478,188,204
+250,Maastricht University,Netherlands,8,355,478,210,208
+251,University of Düsseldorf,Germany,21,168,478,210,298
+252,University of Dundee,United Kingdom,20,164,478,210,354
+253,University of Tsukuba,Japan,13,183,478,108,226
+254,Autonomous University of Barcelona,Spain,3,355,478,210,146
+255,Florida State University,USA,102,355,288,210,201
+256,University of Texas at San Antonio,USA,103,355,478,210,410
+257,London School of Hygiene & Tropical Medicine,United Kingdom,21,355,478,154,302
+258,Lehigh University,USA,104,355,44,210,594
+259,University of Kentucky,USA,105,317,270,210,184
+260,Thomas Jefferson University,USA,106,134,478,210,331
+261,Drexel University,USA,107,355,262,210,366
+262,Colorado State University - Fort Collins,USA,108,203,478,143,234
+263,University of Leicester,United Kingdom,22,355,478,210,254
+264,Durham University,United Kingdom,23,122,237,210,250
+265,Oregon State University,USA,109,175,268,210,247
+266,University of Florence,Italy,6,316,304,93,211
+267,University of Cape Town,South Africa,2,97,169,142,333
+268,"University at Buffalo, The State University of New York",USA,110,355,418,210,203
+269,University College Dublin,Ireland,2,227,182,210,276
+270,University of Science and Technology of China,China,8,355,238,210,144
+271,Virginia Polytechnic Institute and State University,USA,111,270,185,210,196
+272,University of Naples Federico II,Italy,7,324,475,210,163
+273,University of Auckland,New Zealand,1,230,455,210,266
+274,University of Texas Health Science Center at Houston,USA,112,355,478,150,267
+275,Delft University of Technology,Netherlands,9,289,374,210,222
+276,University of Aberdeen,United Kingdom,24,347,223,210,282
+277,Queen's University,Canada,12,301,172,210,253
+278,University of Lisbon,Portugal,1,327,478,147,178
+279,Hiroshima University,Japan,14,355,478,210,294
+280,University of Waterloo,Canada,13,355,125,210,205
+281,Okayama University,Japan,15,355,226,210,332
+282,University of Ulm,Germany,22,355,478,122,285
+283,Chulalongkorn University,Thailand,1,355,51,210,580
+284,Dalhousie University,Canada,14,355,153,210,289
+285,Saint Petersburg State University,Russia,2,37,129,210,619
+286,Norwegian University of Science and Technology,Norway,2,231,163,210,274
+287,University of Reading,United Kingdom,25,241,78,210,393
+288,Wageningen University and Research Centre,Netherlands,10,267,478,141,217
+289,Umeå University,Sweden,7,355,478,210,277
+290,University of Porto,Portugal,2,83,427,89,269
+291,Hong Kong University of Science and Technology,Hong Kong,3,355,279,210,256
+292,Sun Yat-sen University,China,9,355,328,210,198
+293,Medical College of Wisconsin,USA,113,355,478,210,338
+294,City College of New York,USA,114,35,236,210,677
+295,Hannover Medical School,Germany,23,355,478,210,324
+296,"Washington State University, Pullman",USA,115,355,267,122,293
+297,Technical University of Berlin,Germany,24,80,276,210,353
+298,University of South Carolina - Columbia,USA,116,355,440,182,262
+299,Leipzig University,Germany,25,308,478,201,287
+300,University of Stuttgart,Germany,26,78,175,210,379
+301,University of Valencia,Spain,4,355,464,210,210
+302,Linköping University,Sweden,8,355,177,210,290
+303,University of Duisburg-Essen,Germany,27,355,453,210,284
+304,Ruhr University Bochum,Germany,28,355,283,210,235
+305,University of Bergen,Norway,3,355,478,210,249
+306,London School of Economics,United Kingdom,26,70,139,75,520
+307,Wesleyan University,USA,117,130,54,210,986
+308,University of Pisa,Italy,8,268,465,210,229
+309,Autonomous University of Madrid,Spain,5,355,449,210,228
+310,Medical University of Vienna,Austria,2,355,478,210,275
+311,Stellenbosch University,South Africa,3,355,64,210,545
+312,Medical University of South Carolina,USA,118,355,478,210,322
+313,Charles University in Prague,Czech Republic,1,337,478,210,243
+314,Kyungpook National University,South Korea,8,355,446,210,358
+315,"University of Science, Malaysia",Malaysia,1,355,478,210,700
+316,University of Liège,Belgium,6,135,478,136,313
+317,University of Hull,United Kingdom,27,287,253,158,612
+318,Northeastern University,USA,119,295,171,210,383
+319,Kansas State University,USA,120,116,165,210,348
+320,University of Vermont,USA,121,178,215,210,364
+321,Rush University,USA,122,355,478,210,424
+322,University of Louisville,USA,123,355,389,210,335
+323,University of St Andrews,United Kingdom,28,125,478,210,317
+324,University of Warwick,United Kingdom,29,198,394,210,224
+325,University of Rome Tor Vergata,Italy,9,355,478,210,260
+326,University of Innsbruck,Austria,3,190,415,115,413
+327,Darmstadt University of Technology,Germany,29,55,258,210,374
+328,Indian Institute of Technology Delhi,India,1,355,57,210,644
+329,Federal University of Rio de Janeiro,Brazil,2,261,120,210,304
+330,University of Antwerp,Belgium,7,355,478,210,258
+331,National and Kapodistrian University of Athens,Greece,1,355,246,210,248
+332,Boston College,USA,124,355,95,210,548
+333,Vita-Salute San Raffaele University,Italy,10,355,478,210,484
+334,Gwangju Institute of Science and Technology,South Korea,9,355,478,210,528
+335,University of Nebraska–Lincoln,USA,125,154,256,210,272
+336,University of York,United Kingdom,30,355,478,210,272
+337,National Autonomous University of Mexico,Mexico,1,299,478,210,181
+338,University of Regensburg,Germany,30,355,382,210,303
+339,Yokohama National University,Japan,16,52,135,126,841
+340,University of Adelaide,Australia,8,201,400,210,244
+341,University of Genoa,Italy,11,355,478,210,291
+342,Queen's University Belfast,United Kingdom,31,169,399,210,308
+343,University of Marburg,Germany,31,290,478,209,328
+344,University of Pavia,Italy,12,276,385,206,329
+345,"St George's, University of London",United Kingdom,32,355,478,210,525
+346,University of Oregon,USA,126,334,478,210,370
+347,University of Navarra,Spain,6,355,72,210,582
+348,San Diego State University,USA,127,240,187,210,480
+349,Nankai University,China,10,318,168,210,311
+350,University of East Anglia,United Kingdom,33,187,478,174,356
+351,University of Nebraska Medical Center,USA,128,355,478,210,469
+352,University of Southern Denmark,Denmark,4,355,478,210,380
+353,Eindhoven University of Technology,Netherlands,11,355,315,181,296
+354,Xiamen University,China,11,355,100,210,371
+355,University of Otago,New Zealand,2,355,372,210,318
+356,University of Santiago de Compostela,Spain,7,355,478,210,373
+357,University of Exeter,United Kingdom,34,250,371,210,309
+358,University of Jena,Germany,32,355,478,210,278
+359,University of Perugia,Italy,13,355,478,210,367
+360,Justus Liebig University Giessen,Germany,33,355,478,210,336
+361,College of William and Mary,USA,129,355,82,210,639
+362,Ben-Gurion University of the Negev,Israel,5,355,478,165,280
+363,Saint Louis University,USA,130,355,342,195,468
+364,Colorado School of Mines,USA,131,355,76,210,653
+365,Oklahoma State University–Stillwater,USA,132,221,111,210,427
+366,University of Guelph,Canada,15,355,478,210,319
+367,University of Trieste,Italy,14,355,478,210,378
+368,University of Verona,Italy,15,355,478,210,509
+369,"University at Albany, SUNY",USA,133,161,478,161,402
+370,Tongji University,China,12,152,102,210,401
+371,Eötvös Loránd University,Hungary,1,87,478,104,539
+372,University of Alabama - Tuscaloosa,USA,134,312,137,210,513
+373,University of Eastern Finland,Finland,2,355,478,210,377
+374,Ewha Womans University,South Korea,10,355,478,210,474
+375,City University of Hong Kong,Hong Kong,4,355,478,210,255
+376,Tokyo Medical and Dental University,Japan,17,355,478,210,442
+377,University of Victoria,Canada,16,355,478,210,320
+378,University of Buenos Aires,Argentina,1,192,477,176,268
+379,University of Texas Medical Branch at Galveston,USA,135,355,478,210,365
+380,Kyung Hee University,South Korea,11,239,445,210,398
+381,Hong Kong Polytechnic University,Hong Kong,5,355,189,210,261
+382,Saarland University,Germany,34,355,370,210,390
+383,Scuola Normale Superiore di Pisa,Italy,16,229,478,64,530
+384,University of Seville,Spain,8,355,478,210,339
+385,Beijing Normal University,China,13,51,478,210,408
+386,Chiba University,Japan,18,355,478,210,342
+387,University of Ferrara,Italy,17,355,478,210,399
+388,University of Bari Aldo Moro,Italy,18,355,478,210,345
+389,Polytechnic University of Milan,Italy,19,101,203,186,360
+390,Temple University,USA,136,262,478,210,341
+391,University of Turku,Finland,3,355,478,210,320
+392,Aalto University,Finland,4,355,251,210,344
+393,Simon Fraser University,Canada,17,355,478,210,286
+394,Tianjin University,China,14,355,87,210,406
+395,Chalmers University of Technology,Sweden,9,349,332,210,359
+396,Middle East Technical University,Turkey,1,355,79,210,529
+397,Cranfield University,United Kingdom,35,355,71,210,728
+398,York University,Canada,18,355,164,210,397
+399,Xi'an Jiaotong University,China,15,355,127,210,307
+400,Chonnam National University,South Korea,12,355,478,210,411
+401,University of Central Florida,USA,137,355,468,210,388
+402,University of Lorraine,France,14,213,301,185,300
+403,University of Bordeaux II,France,15,355,478,210,440
+404,University of New Hampshire,USA,138,355,346,131,511
+405,Versailles Saint-Quentin-en-Yvelines University,France,16,355,478,210,452
+406,Chonbuk National University,South Korea,13,355,478,210,512
+407,Kumamoto University,Japan,19,279,325,210,473
+408,Huazhong University of Science and Technology,China,16,355,232,210,259
+409,Brunel University,United Kingdom,36,355,147,210,486
+410,Polytechnic University of Catalonia,Spain,9,355,451,210,386
+411,National Chiao Tung University,Taiwan,3,355,220,210,232
+412,Southeast University,China,17,158,409,210,412
+413,Tokyo University of Science,Japan,20,355,478,210,504
+414,Catholic University of the Sacred Heart,Italy,20,355,478,210,422
+415,Brigham Young University,USA,139,288,444,210,495
+416,Technical University of Madrid,Spain,10,206,200,210,478
+417,Nagasaki University,Japan,21,274,128,210,567
+418,National Tsing Hua University,Taiwan,4,244,478,210,230
+419,University of Warsaw,Poland,1,119,478,145,400
+420,King Saud University,Saudi Arabia,1,355,133,210,611
+421,University of Bath,United Kingdom,37,355,352,210,387
+422,Concordia University,Canada,19,355,110,210,540
+423,Georgia Regents University,USA,140,355,478,210,579
+424,Niigata University,Japan,22,355,217,210,503
+425,University of Oulu,Finland,5,253,354,210,426
+426,Pompeu Fabra University,Spain,11,355,478,210,409
+427,Vienna University of Technology,Austria,4,351,413,210,381
+428,Sogang University,South Korea,14,355,478,210,781
+429,Gyeongsang National University,South Korea,15,355,478,210,626
+430,University of Tampere,Finland,6,355,235,210,554
+431,University of Milan - Bicocca,Italy,21,355,478,210,404
+432,University of Bordeaux I,France,17,355,478,210,327
+433,Swedish University of Agricultural Sciences,Sweden,10,355,478,210,376
+434,George Mason University,USA,141,355,478,97,449
+435,Jilin University,China,18,224,469,210,270
+436,University of Delhi,India,2,263,88,210,701
+437,University of Campinas,Brazil,3,355,478,210,297
+438,Wuhan University,China,19,355,228,210,310
+439,West Virginia University,USA,142,314,180,210,441
+440,Pusan National University,South Korea,16,355,422,210,395
+441,University of Mississippi - Oxford Campus,USA,143,355,478,210,384
+442,University of Arkansas for Medical Sciences,USA,144,355,478,210,488
+443,Miami University,USA,145,355,104,210,712
+444,University of Tokushima,Japan,23,109,478,210,603
+445,University of Twente,Netherlands,12,355,478,210,343
+446,Loyola University Chicago,USA,146,355,350,210,538
+447,Ajou University,South Korea,17,355,343,210,646
+448,Syracuse University,USA,147,129,249,210,459
+449,Lancaster University,United Kingdom,38,355,339,210,372
+450,Pontifical Catholic University of Chile,Chile,1,330,263,210,450
+451,University of Chile,Chile,2,232,278,210,416
+452,Innsbruck Medical University,Austria,5,355,478,210,482
+453,University of Granada,Spain,12,355,478,210,316
+454,Kanazawa University,Japan,24,355,327,210,455
+455,University of Parma,Italy,22,355,431,210,421
+456,University of Siena,Italy,23,355,478,210,407
+457,Shandong University,China,20,355,466,210,245
+458,Technical University of Dortmund,Germany,35,355,478,210,454
+459,University of KwaZulu-Natal,South Africa,4,355,142,210,584
+460,"University of Nevada, Reno",USA,148,355,347,210,516
+461,Yokohama City University,Japan,25,355,196,210,650
+462,École normale supérieure de Lyon,France,18,355,478,126,489
+463,University College Cork,Ireland,3,355,359,210,423
+464,Ohio University,USA,149,196,176,210,568
+465,Central South University,China,21,355,162,210,330
+466,University of Modena and Reggio Emilia,Italy,24,355,478,210,435
+467,New Mexico State University,USA,150,355,369,210,677
+468,University of Konstanz,Germany,36,355,478,157,475
+469,University of Hawaii at Manoa,USA,151,355,379,148,451
+470,University of Nebraska Omaha,USA,152,355,349,210,643
+471,Shinshu University,Japan,26,355,333,210,564
+472,University of Strathclyde,United Kingdom,39,355,245,210,382
+473,Baylor University,USA,153,355,351,210,578
+474,Polytechnic University of Valencia,Spain,13,355,478,210,361
+475,Harbin Institute of Technology,China,22,355,289,210,283
+476,University of Rennes 1,France,19,355,478,210,351
+477,University of Arkansas - Fayetteville,USA,154,189,260,210,506
+478,Aristotle University of Thessaloniki,Greece,2,355,478,210,334
+479,Jagiellonian University,Poland,2,355,478,210,396
+480,Texas Tech University (TTU),USA,155,355,277,210,392
+481,University of Rostock,Germany,37,352,478,210,433
+482,University of Akron,USA,156,355,421,210,637
+483,University of Saskatchewan,Canada,20,320,380,210,337
+484,Juntendo University,Japan,27,355,478,210,645
+485,University of Wyoming,USA,157,355,224,210,531
+486,Macquarie University,Australia,9,355,452,210,416
+487,University of Canterbury,New Zealand,3,173,154,210,561
+488,University of Denver,USA,158,283,141,210,906
+489,Illinois Institute of Technology,USA,159,251,123,210,767
+490,Creighton University,USA,160,355,478,210,792
+491,Bielefeld University,Germany,38,355,478,210,487
+492,University of Malaya,Malaysia,2,355,115,210,670
+493,University of Ulsan,South Korea,18,355,247,210,437
+494,City University London,United Kingdom,40,355,103,210,808
+495,Grenoble Institute of Technology,France,20,355,478,210,340
+496,Federal University of Minas Gerais,Brazil,4,355,462,210,430
+497,University of Hanover,Germany,39,355,392,210,431
+498,South China University of Technology,China,23,355,292,210,403
+499,University of Surrey,United Kingdom,41,195,234,210,414
+500,Otto-von-Guericke University Magdeburg,Germany,40,355,478,210,483
+501,Indian Institute of Science,India,3,355,478,210,305
+502,Tokyo Metropolitan University,Japan,28,355,322,210,550
+503,Bar-Ilan University,Israel,6,266,408,210,415
+504,Mississippi State University,USA,161,141,157,210,580
+505,"University of Maryland, Baltimore County",USA,162,355,478,210,554
+506,University of Wollongong,Australia,10,355,274,210,445
+507,Flinders University,Australia,11,82,478,210,551
+508,Martin Luther University of Halle-Wittenberg,Germany,41,345,478,202,385
+509,Graduate University for Advanced Studies,Japan,29,355,478,210,607
+510,Clemson University,USA,163,355,478,210,424
+511,University of Brescia,Italy,25,355,478,210,576
+512,Georgia State University,USA,164,355,434,210,465
+513,Dongguk University,South Korea,19,355,395,210,954
+514,University of Fribourg,Switzerland,8,208,209,210,727
+515,Sichuan University,China,24,355,478,210,306
+516,University of Iceland,Iceland,1,355,478,210,629
+517,University of Sherbrooke,Canada,21,355,478,210,446
+518,University of Graz,Austria,6,338,429,197,526
+519,University of Málaga,Spain,14,355,478,210,428
+520,University of Zaragoza,Spain,15,354,441,210,350
+521,New York Medical College,USA,165,355,478,210,726
+522,SUNY Downstate Medical Center,USA,166,355,478,150,736
+523,École Centrale Paris,France,21,355,108,210,995
+524,Utah State University,USA,167,156,419,210,553
+525,University of Ljubljana,Slovenia,1,355,478,210,346
+526,University of Montpellier 1,France,22,355,478,210,429
+527,Victoria University of Wellington,New Zealand,4,296,161,210,630
+528,East China University of Science and Technology,China,25,355,478,210,444
+529,Konkuk University,South Korea,20,355,403,210,564
+530,University of Potsdam,Germany,42,355,478,210,491
+531,University of the Basque Country,Spain,16,355,478,210,325
+532,University of Nice Sophia Antipolis,France,23,252,478,210,467
+533,University of Udine,Italy,26,355,478,210,583
+534,National Yang-Ming University,Taiwan,5,355,478,210,355
+535,Indian Institute of Technology Bombay,India,4,355,478,210,522
+536,University of Bayreuth,Germany,43,355,478,210,442
+537,University of Wisconsin–Milwaukee,USA,168,218,273,210,537
+538,University of Dayton,USA,169,335,140,210,991
+539,Nihon University,Japan,30,307,474,210,573
+540,Montana State University - Bozeman,USA,170,355,344,210,557
+541,"Royal Holloway, University of London",United Kingdom,42,355,478,210,560
+542,Tokyo Women's Medical University,Japan,31,355,478,210,763
+543,Panjab University,India,5,332,212,210,708
+544,Tampere University of Technology,Finland,7,355,136,210,819
+545,University of Coimbra,Portugal,3,348,478,210,420
+546,University of Newcastle,Australia,12,355,478,210,434
+547,Nara Institute of Science and Technology,Japan,32,355,478,210,715
+548,Auburn University,USA,171,355,261,210,463
+549,University of Bremen,Germany,44,355,478,210,439
+550,Mahidol University,Thailand,2,355,478,210,479
+551,University of Crete,Greece,3,355,478,210,481
+552,Bangor University,United Kingdom,43,246,360,210,624
+553,University of Aveiro,Portugal,4,355,478,210,419
+554,University of Palermo,Italy,27,355,478,210,447
+555,Nagoya City University,Japan,33,355,306,210,764
+556,University of Tartu,Estonia,1,353,478,210,600
+557,University of Savoy,France,24,355,478,210,505
+558,University of Tromsø - The Arctic University of Norway,Norway,4,355,478,210,493
+559,University of Missouri–Kansas City,USA,172,286,357,210,638
+560,Beihang University,China,26,355,254,210,523
+561,American University of Beirut,Lebanon,1,103,205,210,892
+562,University of Nantes,France,25,355,478,210,492
+563,University of Essex,United Kingdom,44,106,335,210,710
+564,University of Zagreb,Croatia,1,355,478,210,572
+565,National Central University,Taiwan,6,204,478,210,369
+566,University Lille 1: Sciences and Technologies,France,26,355,478,210,394
+567,University of Catania,Italy,28,355,478,210,436
+568,National Polytechnic Institute of Toulouse,France,27,355,201,210,499
+569,Indian Institute of Technology Kanpur,India,6,153,308,210,536
+570,Kagoshima University,Japan,34,355,211,210,694
+571,Lanzhou University,China,27,355,478,210,389
+572,James Cook University,Australia,13,355,478,210,510
+573,Shizuoka University,Japan,35,355,478,210,586
+574,Indian Institute of Technology Kharagpur,India,7,355,201,210,501
+575,Second University of Naples,Italy,29,355,478,210,544
+576,Indian Institute of Technology Madras,India,8,355,206,210,532
+577,Plymouth University,United Kingdom,45,355,437,210,534
+578,International School for Advanced Studies,Italy,30,355,478,210,595
+579,Polytechnic University of Turin,Italy,31,355,478,210,464
+580,University of Oviedo,Spain,17,355,478,210,437
+581,Ehime University,Japan,36,355,324,210,585
+582,University of Ioannina,Greece,4,355,478,210,569
+583,University of Cagliari,Italy,32,355,478,210,514
+584,Tottori University,Japan,37,355,199,210,846
+585,Federal University of Rio Grande do Sul,Brazil,5,355,478,210,418
+586,Kent State University,USA,173,355,478,210,616
+587,University of Los Andes (Colombia),Colombia,1,355,150,210,902
+588,Hunan University,China,28,355,294,210,500
+589,Tokai University,Japan,38,355,478,210,697
+590,LSU Health Sciences Center New Orleans,USA,174,355,478,210,796
+591,Southern Illinois University Carbondale,USA,175,191,478,210,571
+592,Tata Institute of Fundamental Research,India,9,355,478,210,458
+593,Aalborg University,Denmark,5,355,384,210,606
+594,Osaka Prefecture University,Japan,39,355,316,210,646
+595,Chang Gung University,Taiwan,7,355,478,210,357
+596,Northern Illinois University,USA,176,355,259,210,671
+597,University of Trento,Italy,33,355,478,210,490
+598,Semmelweis University,Hungary,2,355,478,210,668
+599,University of Science and Technology Beijing,China,29,355,166,210,592
+600,"National University of Ireland, Galway",Ireland,4,355,478,210,593
+601,Dankook University,South Korea,21,355,478,210,896
+602,Istanbul University,Turkey,2,255,337,210,681
+603,Tokyo University of Agriculture and Technology,Japan,40,355,478,210,574
+604,University of Montana - Missoula,USA,177,341,478,210,699
+605,Queensland University of Technology,Australia,14,355,478,210,457
+606,Binghamton University,USA,178,355,229,210,731
+607,Université de Namur,Belgium,8,143,312,210,830
+608,University of Tasmania,Australia,15,355,478,210,461
+609,University of Pretoria,South Africa,5,355,233,210,597
+610,Central China Normal University,China,30,355,478,210,653
+611,Indian Institute of Technology Roorkee,India,10,355,307,210,845
+612,Curtin University,Australia,16,355,478,210,462
+613,Deakin University,Australia,17,355,459,210,556
+614,Tilburg University,Netherlands,13,355,227,210,605
+615,Inha University,South Korea,22,355,387,210,543
+616,University of New Orleans,USA,179,355,478,210,907
+617,Paris-Est Créteil Val-de-Marne University,France,28,355,435,210,710
+618,University of L'Aquila,Italy,34,355,478,210,617
+619,Chungnam National University,South Korea,23,355,478,210,472
+620,University of Salamanca,Spain,18,355,423,210,558
+621,University of Alaska Fairbanks,USA,180,355,478,210,608
+622,University of Poitiers,France,29,236,478,143,615
+623,Albany Medical College,USA,181,142,478,210,993
+624,"Birkbeck, University of London",United Kingdom,46,281,478,180,718
+625,Griffith University,Australia,18,355,478,210,470
+626,Federal University of São Paulo,Brazil,6,355,478,210,515
+627,Carleton University,Canada,22,355,478,210,496
+628,Massey University,New Zealand,5,355,448,210,552
+629,Catholic University of Korea,South Korea,24,355,478,210,598
+630,Open University (UK),United Kingdom,47,355,478,210,613
+631,University of Patras,Greece,5,355,478,210,485
+632,Universidade Nova de Lisboa,Portugal,5,355,478,210,506
+633,Texas A&M Health Science Center,USA,182,355,478,210,664
+634,Braunschweig University of Technology,Germany,45,207,478,210,541
+635,National Chung Hsing University,Taiwan,8,355,364,210,405
+636,La Trobe University,Australia,19,355,439,210,559
+637,Missouri University of Science and Technology,USA,183,355,204,210,696
+638,University of Idaho,USA,184,355,478,210,640
+639,Louisiana Tech University,USA,185,355,213,210,931
+640,University of Portsmouth,United Kingdom,48,355,478,210,759
+641,University of La Laguna,Spain,19,355,478,210,521
+642,Florida International University,USA,186,355,478,210,502
+643,Medical University of Graz,Austria,7,355,478,210,622
+644,Howard University,USA,187,269,478,210,943
+645,University of Hertfordshire,United Kingdom,49,355,478,210,792
+646,State University of New York Upstate Medical University,USA,188,355,478,210,748
+647,Royal College of Surgeons in Ireland,Ireland,5,355,478,210,813
+648,National Technical University of Athens,Greece,6,167,478,210,498
+649,University of Windsor,Canada,23,355,239,210,758
+650,Rovira i Virgili University,Spain,20,355,478,210,575
+651,University of Burgundy,France,30,214,478,210,524
+652,Gunma University,Japan,41,355,478,210,599
+653,AGH University of Science and Technology,Poland,3,257,197,210,722
+654,Gifu University,Japan,42,355,478,210,648
+655,Hacettepe University,Turkey,3,355,478,210,636
+656,Örebro University,Sweden,11,355,478,210,820
+657,Memorial University of Newfoundland,Canada,24,355,478,210,563
+658,Kindai University,Japan,43,355,478,210,655
+659,University of Rhode Island,USA,189,355,353,210,649
+660,University of Alicante,Spain,21,355,478,210,657
+661,New Jersey Institute of Technology,USA,190,235,326,210,745
+662,Lille 2 University of Health and Law,France,31,355,478,210,854
+663,Keele University,United Kingdom,50,355,478,210,635
+664,University of Jyväskylä,Finland,8,355,478,210,471
+665,Rochester Institute of Technology,USA,191,355,366,210,936
+666,Sapporo Medical University,Japan,44,355,478,210,929
+667,Banaras Hindu University,India,11,237,285,210,746
+668,King Abdullah University of Science and Technology,Saudi Arabia,2,355,478,117,799
+669,Northeast Normal University,China,31,355,478,210,716
+670,Portland State University,USA,192,355,272,210,784
+671,University of Québec at Montreal,Canada,25,355,457,210,534
+672,East China Normal University,China,32,355,431,210,477
+673,University of Debrecen,Hungary,3,355,478,210,660
+674,Loma Linda University,USA,193,355,478,210,820
+675,Old Dominion University,USA,194,355,478,210,717
+676,University of Insubria,Italy,35,355,478,210,685
+677,"University of Nevada, Las Vegas",USA,195,355,412,210,619
+678,Hong Kong Baptist University,Hong Kong,6,355,478,210,591
+679,University of Minho,Portugal,6,355,478,210,590
+680,University of Messina,Italy,36,355,478,210,577
+681,University of Texas at Arlington,USA,196,355,478,210,494
+682,"University François Rabelais, Tours",France,32,188,478,210,684
+683,"UNESP, São Paulo State University",Brazil,7,355,478,210,352
+684,Toho University,Japan,45,355,478,154,800
+685,Beijing University of Chemical Technology,China,33,355,405,210,619
+686,"Rutgers, The State University of New Jersey - Newark",USA,197,355,478,210,855
+687,Johannes Kepler University of Linz,Austria,8,355,373,210,738
+688,Warsaw University of Technology,Poland,4,333,478,210,695
+689,University of Paris 13,France,33,355,478,210,672
+690,University of Toyama,Japan,46,355,323,210,659
+691,University of Toledo,USA,198,355,478,210,625
+692,University of Vigo,Spain,22,355,478,210,570
+693,University of Kent,United Kingdom,51,355,375,210,656
+694,Jichi Medical University,Japan,47,355,478,210,894
+695,Roma Tre University,Italy,37,355,478,210,632
+696,Chung Yuan Christian University,Taiwan,9,225,230,210,754
+697,University of Haifa,Israel,7,355,363,210,587
+698,Åbo Akademi University,Finland,9,355,478,210,724
+699,Swansea University,United Kingdom,52,355,355,210,533
+700,China Agricultural University,China,34,355,478,210,432
+701,Marche Polytechnic University,Italy,38,355,478,210,666
+702,"University of Maine, Orono",USA,199,329,478,210,756
+703,Heriot-Watt University,United Kingdom,53,355,381,210,602
+704,Marquette University,USA,200,355,216,210,909
+705,Loughborough University,United Kingdom,54,355,478,210,497
+706,Kaiserslautern University of Technology,Germany,46,355,478,210,652
+707,Aston University,United Kingdom,55,355,331,210,839
+708,University of Girona,Spain,23,355,478,210,682
+709,Hasselt University,Belgium,9,355,309,210,816
+710,Nanjing University of Science and Technology,China,35,355,243,210,852
+711,"University of Natural Resources and Life Sciences, Vienna",Austria,9,355,478,210,746
+712,University of Szeged,Hungary,4,355,478,198,651
+713,Soochow University (Suzhou),China,36,355,478,210,466
+714,University of the Balearic Islands,Spain,24,355,478,210,634
+715,Fuzhou University,China,37,355,420,210,786
+716,University of Memphis,USA,201,355,390,210,782
+717,San Francisco State University,USA,202,258,478,210,876
+718,East Carolina University,USA,203,355,411,210,686
+719,University of Augsburg,Germany,47,355,478,210,780
+720,University of Missouri–St. Louis,USA,204,355,361,210,883
+721,Kyoto Prefectural University of Medicine,Japan,48,355,478,210,823
+722,Shanghai University,China,38,355,478,210,508
+723,University of South Australia,Australia,20,355,280,210,663
+724,Liverpool John Moores University,United Kingdom,56,355,478,210,744
+725,Graz University of Technology,Austria,10,355,478,210,686
+726,Kitasato University,Japan,49,355,478,210,706
+727,University of North Carolina at Charlotte,USA,205,355,264,210,749
+728,"G. d'Annunzio University, Chieti-Pescara",Italy,39,355,478,210,733
+729,University of Cantabria,Spain,25,355,478,210,596
+730,Miguel Hernández University of Elche,Spain,26,355,478,210,769
+731,Donghua University,China,39,355,478,210,833
+732,Comenius University in Bratislava,Slovak Republic,1,355,478,210,709
+733,University of Alabama in Huntsville,USA,206,355,478,210,886
+734,Mie University,Japan,50,355,478,210,805
+735,University of Stirling,United Kingdom,57,355,334,210,804
+736,Hunter College,USA,207,247,383,210,825
+737,Swinburne University of Technology,Australia,21,355,478,210,658
+738,University of Ulster,United Kingdom,58,355,478,210,940
+739,University of Évry Val d'Essonne,France,34,355,478,210,998
+740,University of Salerno,Italy,40,355,478,210,518
+741,National University of La Plata,Argentina,2,355,476,210,546
+742,Masaryk University,Czech Republic,2,355,478,210,667
+743,Yamaguchi University,Japan,51,355,478,210,719
+744,University of Yamanashi,Japan,52,355,478,210,858
+745,Showa University,Japan,53,355,478,210,945
+746,North Dakota State University - Main Campus,USA,208,155,478,210,692
+747,"University of North Texas, Denton",USA,209,355,478,210,683
+748,University of Mississippi Medical Center,USA,210,355,478,210,791
+749,University of Tehran,Iran,1,171,478,210,519
+750,"Paul Valéry University, Montpellier III",France,35,355,478,210,829
+751,Wuhan University of Technology,China,40,355,478,210,794
+752,University of Hyogo,Japan,54,355,478,210,765
+753,The Catholic University of America,USA,211,355,314,210,949
+754,University of Neuchâtel,Switzerland,9,340,478,210,831
+755,National Polytechnic Institute,Mexico,2,322,478,210,549
+756,Jikei University School of Medicine,Japan,55,355,478,210,975
+757,University of Valladolid,Spain,27,355,430,210,675
+758,University of Calabria,Italy,41,355,478,210,566
+759,University of Lübeck,Germany,48,355,478,210,910
+760,Kurume University,Japan,56,355,478,210,981
+761,Peking Union Medical College,China,41,355,478,210,281
+762,Yamagata University,Japan,57,355,478,210,760
+763,University of Córdoba (Spain),Spain,28,355,478,210,623
+764,University of Mons,Belgium,10,355,478,210,789
+765,Saga University,Japan,58,355,478,210,773
+766,Clarkson University,USA,212,355,305,210,943
+767,University of South Alabama,USA,213,355,478,210,966
+768,Inje University,South Korea,25,355,478,210,828
+769,University of Caen Lower Normandy,France,36,193,478,210,626
+770,University of Castilla–La Mancha,Spain,29,355,478,210,631
+771,Czech Technical University in Prague,Czech Republic,3,336,478,210,698
+772,Saitama Medical University,Japan,59,355,478,210,912
+773,Istanbul Technical University,Turkey,4,355,388,210,641
+774,Kaohsiung Medical University,Taiwan,10,355,478,210,562
+775,University of Electro-Communications,Japan,60,140,478,210,846
+776,Yeungnam University,South Korea,26,355,454,210,768
+777,Jawaharlal Nehru Centre for Advanced Scientific Research,India,12,355,478,210,865
+778,"Putra University, Malaysia",Malaysia,3,355,478,210,932
+779,Institut national des sciences Appliquées de Lyon,France,37,355,478,210,517
+780,University of Perpignan Via Domitia,France,38,144,478,210,957
+781,University of Miyazaki,Japan,61,259,478,210,924
+782,Second Military Medical University,China,42,355,478,210,641
+783,Northern Arizona University,USA,214,355,478,210,934
+784,École Polytechnique de Montréal,Canada,26,355,478,210,679
+785,University of Salento,Italy,42,355,478,210,662
+786,Fukuoka University,Japan,62,355,478,210,972
+787,Nagoya Institute of Technology,Japan,63,355,310,210,775
+788,Ankara University,Turkey,5,355,461,210,751
+789,Blaise Pascal University,France,39,355,478,210,735
+790,University of Electronic Science and Technology of China,China,43,355,400,210,589
+791,National Sun Yat-sen University,Taiwan,11,355,478,210,453
+792,University of Rouen,France,40,350,478,210,689
+793,Bowling Green State University,USA,215,355,365,210,907
+794,Norwegian University of Life Sciences,Norway,5,355,478,210,757
+795,University of Picardie Jules Verne,France,41,355,478,210,803
+796,Michigan Technological University,USA,216,323,478,210,779
+797,University of Concepción,Chile,3,355,478,210,704
+798,China Medical University (Taiwan),Taiwan,12,355,478,210,475
+799,University of Hohenheim,Germany,49,355,478,210,753
+800,Aberystwyth University,United Kingdom,59,355,478,210,818
+801,Wilfrid Laurier University,Canada,27,355,240,210,987
+802,Cairo University,Egypt,1,310,473,176,701
+803,University of Murcia,Spain,30,355,478,210,547
+804,"Palacký University, Olomouc",Czech Republic,4,355,478,210,771
+805,Taipei Medical University,Taiwan,13,355,478,210,542
+806,University of Bradford,United Kingdom,60,355,341,210,851
+807,King Fahd University of Petroleum and Minerals,Saudi Arabia,3,355,230,210,954
+808,Ege University,Turkey,6,355,478,210,734
+809,University of Belgrade,Serbia,1,280,478,210,448
+810,"University of Eastern Piedmont Amedeo Avogadro""""",Italy,43,355,478,210,835
+811,Budapest University of Technology and Economics,Hungary,5,238,478,210,714
+812,University of Salzburg,Austria,11,355,367,210,970
+813,University of Massachusetts Lowell,USA,217,355,478,210,926
+814,Jaume I University,Spain,31,355,478,210,806
+815,Chongqing University,China,44,355,302,210,705
+816,Beijing Institute of Technology,China,45,355,478,210,601
+817,Manchester Metropolitan University,United Kingdom,61,355,442,210,919
+818,Zhengzhou University,China,46,355,463,210,725
+819,Dublin City University,Ireland,6,355,478,210,807
+820,"National University of Ireland, Maynooth",Ireland,7,215,478,210,1000
+821,Kangwon National University,South Korea,27,355,478,210,707
+822,"Royal Veterinary College, University of London",United Kingdom,62,205,478,210,827
+823,Wright State University - Dayton,USA,218,355,478,210,794
+824,Capital Medical University,China,47,355,478,210,618
+825,University of Brighton,United Kingdom,63,355,478,210,860
+826,Sofia University,Bulgaria,1,234,478,210,798
+827,University of Regina,Canada,28,355,478,210,889
+828,Magna Græcia University of Catanzaro,Italy,44,355,478,210,939
+829,Chungbuk National University,South Korea,28,355,478,210,751
+830,Kōchi University,Japan,64,355,478,210,925
+831,University of New Brunswick,Canada,29,355,329,210,719
+832,Sejong University,South Korea,29,355,478,210,778
+833,Sharif University of Technology,Iran,2,355,478,210,588
+834,Chung-Ang University,South Korea,30,355,478,210,676
+835,"Queens College, City University of New York",USA,219,303,368,210,992
+836,Murdoch University,Australia,22,355,478,210,812
+837,Chosun University,South Korea,31,355,478,210,918
+838,Vilnius University,Lithuania,1,326,478,210,790
+839,University of Maribor,Slovenia,2,355,478,210,866
+840,Ritsumeikan University,Japan,65,355,281,210,870
+841,University of Sassari,Italy,45,355,478,210,740
+842,Nanjing Normal University,China,48,355,436,210,777
+843,University of Franche-Comté,France,42,284,478,210,832
+844,University of Texas at El Paso,USA,220,355,391,210,897
+845,Rio de Janeiro State University,Brazil,8,355,478,210,754
+846,Jinan University,China,49,355,290,210,855
+847,University of Massachusetts Boston,USA,221,355,478,210,864
+848,University of Alcalá,Spain,32,355,478,210,738
+849,Tehran University of Medical Sciences,Iran,3,355,478,210,603
+850,University of the Ryukyus,Japan,66,355,478,210,887
+851,University of Angers,France,43,355,478,210,824
+852,Fluminense Federal University,Brazil,9,355,300,210,783
+853,Florida Institute of Technology,USA,222,355,478,210,959
+854,Trent University,Canada,30,355,478,210,912
+855,National Chung Cheng University,Taiwan,14,355,478,210,760
+856,Bilkent University,Turkey,7,355,478,210,788
+857,National Taiwan Normal University,Taiwan,15,355,345,210,721
+858,Saitama University,Japan,67,355,318,210,912
+859,RMIT University,Australia,23,355,478,210,690
+860,Hamamatsu University School of Medicine,Japan,68,355,478,210,966
+861,University of Greifswald,Germany,50,355,478,203,741
+862,University of Pécs,Hungary,6,355,478,210,963
+863,University of Fukui,Japan,69,355,478,210,879
+864,Oakland University,USA,223,355,478,210,883
+865,Nanjing University of Technology,China,50,355,478,210,810
+866,"University of Technology, Sydney",Australia,24,355,478,210,613
+867,University of North Carolina at Greensboro,USA,224,355,478,210,936
+868,"All India Institute of Medical Sciences, New Delhi",India,13,355,478,210,879
+869,Kyoto Institute of Technology,Japan,70,355,478,210,927
+870,Ocean University of China,China,51,355,478,210,703
+871,Chiang Mai University,Thailand,3,355,478,210,838
+872,University of Camerino,Italy,46,355,478,210,844
+873,Hirosaki University,Japan,71,355,478,210,952
+874,University of North Dakota,USA,225,355,478,210,935
+875,University of Extremadura,Spain,33,355,478,210,729
+876,Teikyo University,Japan,72,355,478,210,965
+877,Jiangnan University,China,52,355,478,210,873
+878,Adam Mickiewicz University in Poznań,Poland,5,233,478,210,665
+879,University of Waikato,New Zealand,6,355,340,210,973
+880,University of Veterinary Medicine Vienna,Austria,12,355,478,210,853
+881,University of Cádiz,Spain,34,355,478,210,863
+882,Florida Atlantic University,USA,226,355,478,210,848
+883,Huazhong Agricultural University,China,53,355,478,210,691
+884,Brock University,Canada,31,355,478,210,899
+885,University of Lleida,Spain,35,355,478,210,871
+886,Shanghai Normal University,China,54,355,458,210,974
+887,Jean Monnet University,France,44,355,478,210,661
+888,Shimane University,Japan,73,355,478,210,922
+889,University of Orléans,France,45,355,478,210,743
+890,University of Siegen,Germany,51,355,478,210,877
+891,Makerere University,Uganda,1,355,478,210,915
+892,"University of Wales, Trinity Saint David",United Kingdom,64,355,478,210,966
+893,National Taiwan University of Science and Technology,Taiwan,16,355,478,210,610
+894,University of Brasília,Brazil,10,355,450,210,785
+895,University of Western Brittany,France,46,355,478,210,834
+896,Nanjing Agricultural University,China,55,355,478,210,674
+897,National University of Córdoba,Argentina,3,355,478,210,713
+898,Federal University of Santa Catarina,Brazil,11,355,478,210,608
+899,National Taiwan Ocean University,Taiwan,17,355,317,210,774
+900,Gazi University,Turkey,8,355,478,210,742
+901,National University of Colombia,Colombia,2,355,297,210,882
+902,University of Jaén,Spain,36,355,478,210,932
+903,Boğaziçi University,Turkey,9,355,478,210,817
+904,Jadavpur University,India,14,355,478,210,871
+905,Pukyong National University,South Korea,32,355,478,210,904
+906,University of Western Sydney,Australia,25,355,478,210,693
+907,Northeastern University (China),China,56,355,425,210,797
+908,University of Mannheim,Germany,52,355,478,210,949
+909,University of Osnabrück,Germany,53,355,478,210,841
+910,Charles Darwin University,Australia,26,355,478,210,911
+911,University of Hyderabad,India,15,355,478,210,857
+912,Northwest University (China),China,57,355,478,210,969
+913,University of Southern Mississippi,USA,227,355,478,210,903
+914,University of Wrocław,Poland,6,344,478,210,732
+915,Carlos III University of Madrid,Spain,37,355,478,210,669
+916,Novosibirsk State University,Russia,3,147,478,210,875
+917,Nanjing Medical University,China,58,355,478,210,672
+918,Nicolaus Copernicus University in Toruń,Poland,7,355,478,210,879
+919,Federal University of Santa Maria,Brazil,12,355,414,210,985
+920,Chemnitz University of Technology,Germany,54,355,330,210,988
+921,Southwest University,China,59,264,478,210,760
+922,Wrocław University of Technology,Poland,8,355,443,210,771
+923,"University of California, Merced",USA,228,355,478,210,957
+924,United Arab Emirates University,United Arab Emirates,1,355,478,210,983
+925,Federal University of São Carlos,Brazil,13,355,478,210,688
+926,University of Thessaly,Greece,7,355,478,210,867
+927,University of Basilicata,Italy,47,355,478,210,938
+928,Feng Chia University,Taiwan,18,355,376,210,869
+929,Federal University of Paraná,Brazil,14,355,478,210,730
+930,University of Almería,Spain,38,355,478,210,959
+931,Hallym University,South Korea,33,355,478,210,942
+932,Fourth Military Medical University,China,60,355,478,210,680
+933,University of the Republic (Uruguay),Uruguay,1,355,478,210,940
+934,Dokuz Eylül University,Turkey,10,355,478,210,948
+935,Nanjing University of Aeronautics and Astronautics,China,61,355,478,210,775
+936,Public University of Navarre,Spain,39,355,478,210,959
+937,University of A Coruña,Spain,40,355,478,210,947
+938,Isfahan University of Technology,Iran,4,355,478,210,722
+939,University of New England (Australia),Australia,27,355,478,210,916
+940,Federal University of Pernambuco,Brazil,15,355,478,210,765
+941,Jiangsu University,China,62,355,478,210,836
+942,Third Military Medical University,China,63,355,478,210,800
+943,South China Normal University,China,64,355,478,210,737
+944,University of Limerick,Ireland,8,355,478,210,897
+945,Xiangtan University,China,65,355,393,210,893
+946,Yangzhou University,China,66,355,478,210,928
+947,Northwestern Polytechnical University,China,67,355,417,210,628
+948,University of Reims Champagne-Ardenne,France,47,355,478,210,977
+949,Ibaraki University,Japan,74,355,478,210,995
+950,Chung Shan Medical University,Taiwan,19,355,478,210,750
+951,Alexandria University,Egypt,2,254,478,210,963
+952,Yuan Ze University,Taiwan,20,355,478,210,894
+953,University of Cyprus,Cyprus,1,355,478,210,802
+954,University of Silesia,Poland,9,355,478,210,815
+955,Southern Medical University,China,68,355,478,210,873
+956,Shiraz University,Iran,5,355,478,210,860
+957,University of Bucharest,Romania,1,321,478,210,837
+958,Mansoura University,Egypt,3,355,478,210,978
+959,Amirkabir University of Technology,Iran,6,355,478,210,769
+960,Beijing Jiaotong University,China,69,355,478,210,971
+961,University of Valenciennes and Hainaut-Cambresis,France,48,355,478,210,840
+962,University of the Algarve,Portugal,7,355,478,210,951
+963,"University of Chemistry and Technology, Prague",Czech Republic,5,355,478,210,994
+964,Federal University of Ceará,Brazil,16,355,478,210,826
+965,Ain Shams University,Egypt,4,355,478,210,891
+966,University of Oldenburg,Germany,55,355,478,210,849
+967,Federal University of Bahia,Brazil,17,355,478,210,981
+968,Hunan Normal University,China,70,355,478,210,923
+969,Western Michigan University,USA,229,355,478,210,962
+970,University of Seoul,South Korea,34,355,478,210,997
+971,Federico Santa María Technical University,Chile,4,355,478,210,984
+972,Ryerson University,Canada,32,355,478,210,813
+973,South China Agricultural University,China,71,355,478,210,946
+974,Fu Jen Catholic University,Taiwan,21,355,478,210,978
+975,China Pharmaceutical University,China,72,355,478,210,919
+976,Tarbiat Modares University,Iran,7,355,478,210,811
+977,University of Puerto Rico at Mayagüez,Puerto Rico,1,355,478,210,999
+978,National University of Rosario,Argentina,4,355,478,210,976
+979,University of Pau and Pays de l'Adour,France,49,355,478,210,988
+980,Xidian University,China,73,355,478,210,888
+981,Zhejiang University of Technology,China,74,355,478,210,917
+982,China Medical University (PRC),China,75,355,478,210,849
+983,Federal University of ABC,Brazil,18,355,478,210,952
+984,King Juan Carlos University,Spain,41,355,478,210,859
+985,Beijing University of Technology,China,76,355,478,210,809
+986,Guangxi University,China,77,313,478,210,919
+987,Northwest A&F University,China,78,355,478,210,787
+988,Shanxi University,China,79,355,478,210,885
+989,Tamkang University,Taiwan,22,355,478,210,929
+990,Harbin Medical University,China,80,355,478,210,900
+991,Zhejiang Normal University,China,81,355,478,210,905
+992,King Abdulaziz University,Saudi Arabia,4,355,470,210,843
+993,Iran University of Science and Technology,Iran,8,355,478,210,822
+994,I-Shou University,Taiwan,23,355,478,210,878
+995,University of Maine (Le Mans),France,50,355,478,210,990
+996,National Dong Hwa University,Taiwan,24,355,478,210,901
+997,National Taipei University of Technology,Taiwan,25,355,478,210,867
+998,Shaanxi Normal University,China,82,355,478,210,956
+999,National University of Defense Technology,China,83,355,478,210,860
+1000,Yanbian University,China,84,355,478,210,890
+1,Harvard University,USA,1,1,1,1,1
+2,Stanford University,USA,2,9,2,4,5
+3,Massachusetts Institute of Technology,USA,3,3,11,2,15
+4,University of Cambridge,United Kingdom,1,2,10,5,11
+5,University of Oxford,United Kingdom,2,7,13,10,7
+6,Columbia University,USA,4,13,6,9,13
+7,"University of California, Berkeley",USA,5,5,21,6,10
+8,University of Chicago,USA,6,11,14,8,17
+9,Princeton University,USA,7,4,15,3,72
+10,Cornell University,USA,8,12,18,14,24
+11,Yale University,USA,9,10,26,11,18
+12,California Institute of Technology,USA,10,6,328,7,53
+13,University of Tokyo,Japan,1,16,3,38,14
+14,University of Pennsylvania,USA,11,20,4,28,8
+15,"University of California, Los Angeles",USA,12,28,27,13,6
+16,Johns Hopkins University,USA,13,18,84,16,4
+17,Kyoto University,Japan,2,22,16,24,30
+18,New York University,USA,14,32,22,18,47
+19,"University of Michigan, Ann Arbor",USA,15,24,17,140,3
+20,Swiss Federal Institute of Technology in Zurich,Switzerland,1,17,64,17,44
+21,"University of California, San Diego",USA,16,36,567,19,16
+22,Northwestern University,USA,17,163,12,104,27
+23,Hebrew University of Jerusalem,Israel,1,15,164,15,120
+24,Seoul National University,South Korea,1,367,9,218,36
+25,University of Wisconsin–Madison,USA,18,29,29,34,21
+26,"University of California, San Francisco",USA,19,367,567,20,22
+27,University College London,United Kingdom,3,21,447,27,12
+28,Duke University,USA,20,74,31,56,19
+29,Rockefeller University,USA,21,49,567,12,372
+30,University of Texas at Austin,USA,22,75,36,25,48
+31,University of Washington - Seattle,USA,23,48,103,41,9
+32,University of Toronto,Canada,1,70,51,32,2
+33,University of Illinois at Urbana–Champaign,USA,24,33,75,21,40
+34,Keio University,Japan,3,284,5,218,309
+35,Imperial College London,United Kingdom,4,90,82,30,19
+36,École Polytechnique,France,1,98,7,216,327
+37,École normale supérieure - Paris,France,2,8,502,54,379
+38,Waseda University,Japan,4,288,8,218,406
+39,Weizmann Institute of Science,Israel,2,19,567,22,246
+40,University of North Carolina at Chapel Hill,USA,25,124,69,86,32
+41,University of Virginia,USA,26,209,20,126,94
+42,McGill University,Canada,2,34,37,75,33
+43,"Purdue University, West Lafayette",USA,27,55,33,47,75
+44,Dartmouth College,USA,28,40,19,218,246
+45,Osaka University,Japan,5,46,39,75,50
+46,University of Pittsburgh - Pittsburgh Campus,USA,29,79,169,218,25
+47,"Pennsylvania State University, University Park",USA,30,230,44,62,49
+48,"University of Minnesota, Twin Cities",USA,31,63,130,63,23
+49,"Ohio State University, Columbus",USA,32,96,87,82,28
+50,Rutgers University-New Brunswick,USA,33,91,40,37,100
+51,University of Southern California,USA,34,152,62,39,57
+52,Washington University in St. Louis,USA,35,101,96,71,41
+53,"University of California, Davis",USA,36,54,227,59,29
+54,University of Colorado Boulder,USA,37,80,67,31,96
+55,University of Edinburgh,United Kingdom,5,44,127,33,54
+56,Peking University,China,1,182,38,218,52
+57,National Taiwan University,Taiwan,1,92,25,218,46
+58,University of Paris-Sud,France,3,26,393,26,73
+59,Lomonosov Moscow State University,Russia,1,14,175,48,268
+60,University of Florida,USA,38,214,276,96,37
+61,Carnegie Mellon University,USA,39,25,160,23,211
+62,University of British Columbia,Canada,3,81,275,93,26
+63,Pierre-and-Marie-Curie University,France,4,30,404,88,31
+64,"University of California, Santa Barbara",USA,40,133,280,29,111
+65,National University of Singapore,Singapore,1,367,98,218,34
+66,Boston University,USA,41,303,54,83,60
+67,University of Manchester,United Kingdom,6,99,92,72,43
+68,University of Arizona,USA,42,139,55,87,74
+69,Vanderbilt University,USA,43,87,94,110,55
+70,University of Utah,USA,44,97,105,67,97
+71,Karolinska Institute,Sweden,1,149,567,36,51
+72,"University of Maryland, College Park",USA,45,68,210,43,58
+73,Tohoku University,Japan,6,41,170,218,68
+74,University of Copenhagen,Denmark,1,117,149,64,38
+75,University of Texas Southwestern Medical Center,USA,46,59,567,35,131
+76,Ruprecht Karl University of Heidelberg,Germany,1,38,402,51,69
+77,University of Notre Dame,USA,47,221,24,155,242
+78,Tsinghua University,China,2,309,73,218,63
+79,Ludwig Maximilian University of Munich,Germany,2,42,129,92,66
+80,Georgia Institute of Technology,USA,48,135,60,218,107
+81,University of Rochester,USA,49,72,53,113,114
+82,Katholieke Universiteit Leuven,Belgium,1,367,202,218,35
+83,Brown University,USA,50,64,43,73,121
+84,Emory University,USA,51,367,146,116,67
+85,Erasmus University Rotterdam,Netherlands,1,367,46,189,87
+86,Tel Aviv University,Israel,3,77,107,50,98
+87,Utrecht University,Netherlands,2,84,199,115,39
+88,University of Sydney,Australia,1,105,198,166,45
+89,"University of California, Irvine",USA,52,227,567,44,78
+90,University of Texas MD Anderson Cancer Center,USA,53,367,567,80,93
+91,Swiss Federal Institute of Technology in Lausanne,Switzerland,2,367,74,116,124
+92,University of Geneva,Switzerland,3,35,191,42,122
+93,University of Melbourne,Australia,2,141,113,218,42
+94,King's College London,United Kingdom,7,27,190,114,76
+95,Tufts University,USA,54,60,48,182,166
+96,University of Zurich,Switzerland,4,115,389,85,56
+97,Arizona State University,USA,55,367,455,66,143
+98,Yonsei University,South Korea,2,367,45,218,140
+99,University of Oslo,Norway,1,53,286,40,106
+100,Kyushu University,Japan,7,367,49,218,152
+101,Technical University of Munich,Germany,3,37,118,177,104
+102,"Texas A&M University, College Station",USA,56,339,108,46,77
+103,University of Queensland,Australia,3,269,292,142,65
+104,Mines ParisTech,France,5,278,23,169,977
+105,Case Western Reserve University,USA,57,50,215,195,137
+106,Indiana University - Bloomington,USA,58,134,35,178,180
+107,University of Alberta,Canada,4,169,151,153,62
+108,Leiden University,Netherlands,3,120,567,102,82
+109,Tokyo Institute of Technology,Japan,8,170,50,128,169
+110,University of Groningen,Netherlands,4,313,193,196,64
+111,University of Helsinki,Finland,1,56,551,111,80
+112,Sapienza University of Rome,Italy,1,67,205,45,83
+113,Georgetown University,USA,59,159,34,218,298
+114,University of Amsterdam,Netherlands,5,109,317,212,70
+115,Korea University,South Korea,3,367,58,218,172
+116,University of Barcelona,Spain,1,367,226,218,61
+117,Lund University,Sweden,2,136,466,169,85
+118,Michigan State University,USA,60,112,162,218,88
+119,Ghent University,Belgium,2,123,329,147,84
+120,Rice University,USA,61,52,161,95,255
+121,Baylor College of Medicine,USA,62,367,567,218,113
+122,Aarhus University,Denmark,2,310,165,106,91
+123,University of Bristol,United Kingdom,8,194,196,74,92
+124,Uppsala University,Sweden,3,73,321,70,95
+125,Nagoya University,Japan,9,39,322,53,138
+126,Royal Institute of Technology,Sweden,4,199,30,105,221
+127,University of Colorado Denver,USA,63,367,567,140,135
+128,University of Glasgow,United Kingdom,9,234,89,218,123
+129,VU University Amsterdam,Netherlands,6,367,385,218,79
+130,University of New South Wales,Australia,4,177,70,218,90
+131,Paris Diderot University - Paris 7,France,6,127,567,68,105
+132,University of São Paulo,Brazil,1,297,71,218,59
+133,Western University (The University of Western Ontario),Canada,5,367,41,218,149
+134,Radboud University Nijmegen,Netherlands,7,128,274,218,89
+135,Nanyang Technological University,Singapore,2,367,567,218,102
+136,Technion – Israel Institute of Technology,Israel,4,45,180,55,186
+137,University of Miami,USA,64,367,241,218,159
+138,Stony Brook University,USA,65,186,567,58,173
+139,University of Texas at Dallas,USA,66,367,159,218,250
+140,University of Nottingham,United Kingdom,10,131,109,84,116
+141,University of Iowa,USA,67,233,296,167,103
+142,Southern Methodist University,USA,68,179,28,218,624
+143,Icahn School of Medicine at Mount Sinai,USA,69,367,567,218,160
+144,Korea Advanced Institute of Science and Technology (KAIST),South Korea,4,367,194,218,183
+145,Monash University,Australia,5,277,145,218,86
+146,University of Alabama at Birmingham,USA,70,367,567,218,141
+147,Free University of Berlin,Germany,4,76,548,128,109
+148,University of Southampton,United Kingdom,11,329,95,218,115
+149,University of the Witwatersrand,South Africa,1,61,32,172,442
+150,McMaster University,Canada,6,222,268,163,127
+151,University of Montreal,Canada,7,320,376,218,101
+152,University of Birmingham,United Kingdom,12,65,158,205,117
+153,Humboldt University of Berlin,Germany,5,291,567,108,108
+154,"University of California, Santa Cruz",USA,71,175,567,100,243
+155,Albert Ludwig University of Freiburg,Germany,6,148,134,193,156
+156,University of Tübingen,Germany,7,69,490,103,142
+157,University of Cincinnati,USA,72,188,86,218,150
+158,University of Bonn,Germany,8,58,249,65,153
+159,Wake Forest University,USA,73,265,83,218,249
+160,University of Basel,Switzerland,5,83,363,60,167
+161,University of Leeds,United Kingdom,13,62,157,218,133
+162,University of Hamburg,Germany,9,314,136,135,147
+163,Université libre de Bruxelles,Belgium,3,173,110,69,236
+164,Indiana University-Purdue University Indianapolis,USA,74,367,492,218,187
+165,Pohang University of Science and Technology,South Korea,5,367,567,218,285
+166,Oregon Health & Science University,USA,75,367,567,128,184
+167,University of Calgary,Canada,8,367,123,218,145
+168,Stockholm University,Sweden,5,129,79,187,202
+169,University of Padua,Italy,2,281,567,218,99
+170,University of Hong Kong,Hong Kong,1,287,128,218,139
+171,Yeshiva University,USA,76,200,567,218,195
+172,University of Milan,Italy,3,162,441,182,118
+173,University of Sheffield,United Kingdom,14,142,209,196,129
+174,Technical University of Denmark,Denmark,3,351,510,202,220
+175,"University of Maryland, Baltimore",USA,77,367,567,218,125
+176,Goethe University Frankfurt,Germany,10,111,219,89,179
+177,University of Göttingen,Germany,11,43,171,176,174
+178,Hokkaido University,Japan,10,279,277,135,148
+179,Australian National University,Australia,6,196,379,52,130
+180,Shanghai Jiao Tong University,China,3,335,143,218,81
+181,University of New Mexico,USA,78,367,567,218,223
+182,University of Strasbourg,France,7,71,567,49,191
+183,University of Massachusetts Medical School,USA,79,367,567,80,296
+184,University of Houston,USA,80,367,42,218,310
+185,"Trinity College, Dublin",Ireland,1,338,78,200,289
+186,University of Lausanne,Switzerland,6,102,423,218,235
+187,Iowa State University,USA,81,286,186,109,151
+188,Joseph Fourier University,France,8,195,567,218,110
+189,Wayne State University,USA,82,367,183,218,189
+190,University of South Florida - Tampa,USA,83,367,418,218,233
+191,Zhejiang University,China,4,367,309,218,71
+192,Hanyang University,South Korea,6,367,168,218,286
+193,University of Ottawa,Canada,9,223,163,218,171
+194,University of Missouri–Columbia,USA,84,250,88,98,222
+195,Fudan University,China,5,367,203,218,112
+196,University of Kansas,USA,85,228,91,218,212
+197,University of Cologne,Germany,12,367,132,201,204
+198,University of Georgia,USA,86,93,188,172,181
+199,University of Liverpool,United Kingdom,15,176,179,207,154
+200,University of Bern,Switzerland,7,184,526,213,163
+201,Cardiff University,United Kingdom,16,321,218,143,178
+202,George Washington University,USA,87,192,56,218,301
+203,University of Illinois at Chicago,USA,88,367,541,218,126
+204,University of Erlangen-Nuremberg,Germany,13,231,554,218,176
+205,University of Münster,Germany,14,113,421,174,170
+206,Aix-Marseille University,France,9,218,451,218,119
+207,Claude Bernard University Lyon 1,France,10,367,567,218,132
+208,University of Bologna,Italy,4,350,348,218,136
+209,Queen Mary University of London,United Kingdom,17,147,319,218,226
+210,Dresden University of Technology,Germany,15,367,567,218,188
+211,Sungkyunkwan University,South Korea,7,367,225,218,194
+212,Newcastle University,United Kingdom,18,367,222,218,192
+213,Karlsruhe Institute of Technology,Germany,16,356,208,131,193
+214,"University of California, Riverside",USA,89,247,567,218,209
+215,University of Kiel,Germany,17,193,487,198,232
+216,University of Western Australia,Australia,7,156,306,145,146
+217,Paris Descartes University,France,11,203,567,218,177
+218,University of Connecticut,USA,90,296,259,218,168
+219,University of Massachusetts Amherst,USA,91,212,141,159,198
+220,Chinese University of Hong Kong,Hong Kong,2,100,479,116,162
+221,University of Turin,Italy,5,315,450,163,206
+222,University of Manitoba,Canada,10,157,93,155,261
+223,University of Vienna,Austria,1,191,185,101,231
+224,University of Montpellier,France,12,289,462,169,165
+225,Maastricht University,Netherlands,8,367,567,218,185
+226,National Cheng Kung University,Taiwan,2,367,52,218,164
+227,"University of Tennessee, Knoxville",USA,92,319,117,218,196
+228,Complutense University of Madrid,Spain,2,86,68,214,215
+229,Laval University,Canada,11,292,273,218,207
+230,RWTH Aachen University,Germany,18,357,238,131,197
+231,Université catholique de Louvain,Belgium,4,367,264,97,283
+232,North Carolina State University,USA,93,251,228,218,157
+233,Johannes Gutenberg University of Mainz,Germany,19,367,567,194,210
+234,University of Texas Health Science Center at San Antonio,USA,94,367,567,218,314
+235,Julius-Maximilian's University of Würzburg,Germany,20,106,391,168,216
+236,Paul Sabatier University - Toulouse III,France,13,367,567,218,158
+237,University of Gothenburg,Sweden,6,257,294,116,217
+238,University College Dublin,Ireland,2,241,112,218,288
+239,University of Science and Technology of China,China,6,367,192,218,128
+240,University of Leicester,United Kingdom,19,367,567,218,258
+241,Autonomous University of Barcelona,Spain,3,367,567,218,144
+242,University of Dundee,United Kingdom,20,178,567,218,354
+243,Norwegian University of Science and Technology,Norway,2,252,119,75,279
+244,Nanjing University,China,7,342,362,218,134
+245,Okayama University,Japan,11,367,288,218,353
+246,London School of Hygiene & Tropical Medicine,United Kingdom,21,367,567,159,300
+247,University of Florence,Italy,6,327,326,94,218
+248,University of Cape Town,South Africa,2,104,126,146,319
+249,University of Texas Health Science Center at Houston,USA,95,367,567,155,257
+250,Moscow Institute of Physics and Technology,Russia,2,23,339,218,949
+251,University of Düsseldorf,Germany,21,185,567,218,297
+252,Florida State University,USA,96,367,334,218,200
+253,University of Sussex,United Kingdom,22,151,257,57,359
+254,Thomas Jefferson University,USA,97,158,567,218,333
+255,Delft University of Technology,Netherlands,9,307,300,218,224
+256,Virginia Polytechnic Institute and State University,USA,98,283,152,218,201
+257,University of Lisbon,Portugal,1,337,465,152,155
+258,Drexel University,USA,99,367,233,218,362
+259,Virginia Commonwealth University,USA,100,367,403,150,264
+260,Oregon State University,USA,101,189,239,218,263
+261,Durham University,United Kingdom,23,132,267,116,248
+262,University of Tsukuba,Japan,12,202,567,107,230
+263,University of Reading,United Kingdom,24,258,63,218,400
+264,Lehigh University,USA,102,367,47,218,615
+265,Medical University of Vienna,Austria,2,367,567,218,251
+266,University of Auckland,New Zealand,1,235,419,218,253
+267,University of Kentucky,USA,103,332,290,218,182
+268,University of Naples Federico II,Italy,7,331,459,218,175
+269,University of Waterloo,Canada,12,367,124,218,190
+270,Charles University in Prague,Czech Republic,1,238,560,116,228
+271,Colorado State University - Fort Collins,USA,104,211,493,148,244
+272,Tulane University,USA,105,324,144,218,365
+273,"University at Buffalo, The State University of New York",USA,106,367,398,218,203
+274,Brandeis University,USA,107,51,342,78,549
+275,Northeastern University,USA,108,316,125,218,370
+276,Wageningen University and Research Centre,Netherlands,10,293,512,175,214
+277,Sun Yat-sen University,China,8,367,254,218,161
+278,University of Ulm,Germany,22,367,471,131,290
+279,London School of Economics,United Kingdom,25,78,65,91,503
+280,Vrije Universiteit Brussel,Belgium,5,110,567,218,294
+281,University of Delaware,USA,109,318,337,135,272
+282,Rensselaer Polytechnic Institute,USA,110,137,142,218,402
+283,University of Bergen,Norway,3,367,567,218,229
+284,Queen's University,Canada,13,322,155,218,254
+285,University of Aberdeen,United Kingdom,26,360,314,199,273
+286,Dalhousie University,Canada,14,367,137,218,280
+287,Umeå University,Sweden,7,367,567,218,275
+288,University of Duisburg-Essen,Germany,23,367,498,218,287
+289,City College of New York,USA,111,31,187,218,680
+290,Hiroshima University,Japan,13,367,567,218,304
+291,University of Texas at San Antonio,USA,112,367,567,218,445
+292,Hannover Medical School,Germany,24,367,567,218,322
+293,University of Warwick,United Kingdom,27,210,444,116,205
+294,University of Valencia,Spain,4,367,470,218,208
+295,University of Pisa,Italy,8,273,473,218,227
+296,Ruhr University Bochum,Germany,25,367,235,218,236
+297,Medical College of Wisconsin,USA,113,367,567,218,337
+298,University of Louisville,USA,114,367,484,218,338
+299,University of Bordeaux,France,14,354,567,218,291
+300,University of South Carolina - Columbia,USA,115,367,299,185,262
+301,National and Kapodistrian University of Athens,Greece,1,367,200,218,245
+302,Leipzig University,Germany,26,326,567,208,281
+303,Medical University of South Carolina,USA,116,367,567,218,316
+304,Autonomous University of Madrid,Spain,5,367,460,218,225
+305,Dalian University of Technology,China,9,367,104,218,313
+306,Stellenbosch University,South Africa,3,367,66,218,520
+307,Kyungpook National University,South Korea,8,367,412,218,355
+308,University of Porto,Portugal,2,94,316,90,266
+309,University of St Andrews,United Kingdom,28,145,506,218,308
+310,Gwangju Institute of Science and Technology,South Korea,9,367,567,218,540
+311,Chulalongkorn University,Thailand,1,367,57,218,584
+312,University of Antwerp,Belgium,6,367,567,218,265
+313,Xiamen University,China,10,367,80,218,331
+314,University of Nebraska–Lincoln,USA,117,165,207,218,278
+315,Nankai University,China,11,334,135,218,282
+316,University of Stuttgart,Germany,27,82,172,218,399
+317,University of Rome Tor Vergata,Italy,9,367,557,218,267
+318,University of Regensburg,Germany,28,367,303,218,302
+319,Hong Kong University of Science and Technology,Hong Kong,3,367,359,218,256
+320,Kobe University,Japan,14,95,240,116,368
+321,University of Liège,Belgium,7,143,567,144,317
+322,Federal University of Rio de Janeiro,Brazil,2,125,116,218,305
+323,Rush University,USA,118,367,567,218,427
+324,University of Vermont,USA,119,198,256,218,357
+325,University of York,United Kingdom,29,367,567,218,270
+326,Boston College,USA,120,367,97,218,557
+327,University of Pavia,Italy,10,295,380,214,330
+328,University of Jena,Germany,29,367,567,218,260
+329,Vita-Salute San Raffaele University,Italy,11,367,567,218,478
+330,University of Genoa,Italy,12,367,567,218,299
+331,Tianjin University,China,12,367,77,218,348
+332,Louisiana State University - Baton Rouge,USA,121,270,177,218,292
+333,University of Exeter,United Kingdom,30,264,481,218,293
+334,National Autonomous University of Mexico,Mexico,1,282,546,218,199
+335,University of Adelaide,Australia,8,219,445,218,234
+336,University of East Anglia,United Kingdom,31,206,567,179,349
+337,York University,Canada,15,367,106,218,382
+338,University of Navarra,Spain,6,367,76,218,578
+339,University of Oregon,USA,122,346,567,218,378
+340,"St George's, University of London",United Kingdom,32,367,567,218,554
+341,Indian Institute of Technology Delhi,India,1,367,59,218,635
+342,University of Trieste,Italy,13,367,443,218,395
+343,Queen's University Belfast,United Kingdom,33,183,387,218,306
+344,University of Perugia,Italy,14,367,567,116,375
+345,Technical University of Berlin,Germany,30,85,271,218,360
+346,University of Marburg,Germany,31,304,567,217,329
+347,University of Innsbruck,Austria,3,197,397,112,430
+348,Eindhoven University of Technology,Netherlands,11,367,347,186,306
+349,Ben-Gurion University of the Negev,Israel,5,367,567,218,277
+350,University of Oklahoma - Norman Campus,USA,123,367,150,218,383
+351,Wesleyan University,USA,124,154,61,218,983
+352,University of Victoria,Canada,16,367,567,218,321
+353,Kansas State University,USA,125,130,229,218,373
+354,Hong Kong Polytechnic University,Hong Kong,4,367,166,218,259
+355,Linköping University,Sweden,8,367,237,218,323
+356,University of Southern Denmark,Denmark,4,367,567,218,386
+357,University of Otago,New Zealand,2,367,377,218,312
+358,Justus Liebig University Giessen,Germany,32,367,567,218,332
+359,University of New Hampshire,USA,126,367,318,79,531
+360,College of William and Mary,USA,127,367,85,218,611
+361,San Diego State University,USA,128,248,204,218,467
+362,Simon Fraser University,Canada,17,367,567,218,284
+363,University of Santiago de Compostela,Spain,7,367,489,218,385
+364,Saint Louis University,USA,129,367,261,202,458
+365,Colorado School of Mines,USA,130,367,81,218,668
+366,University of Eastern Finland,Finland,2,367,567,218,374
+367,University of Buenos Aires,Argentina,1,126,500,180,276
+368,University of Guelph,Canada,18,367,483,218,325
+369,University of Ferrara,Italy,15,367,567,218,416
+370,Polytechnic University of Catalonia,Spain,8,367,330,218,371
+371,Versailles Saint-Quentin-en-Yvelines University,France,15,367,567,218,443
+372,Saarland University,Germany,33,367,375,218,392
+373,City University of Hong Kong,Hong Kong,5,367,567,218,252
+374,Darmstadt University of Technology,Germany,34,66,344,218,376
+375,Pompeu Fabra University,Spain,9,367,567,218,397
+376,Pontifical Catholic University of Chile,Chile,1,343,139,218,446
+377,University of Bari Aldo Moro,Italy,16,367,567,218,352
+378,University of Texas Medical Branch at Galveston,USA,131,367,567,218,401
+379,University of Delhi,India,2,240,72,218,703
+380,"Washington State University, Pullman",USA,132,367,301,131,334
+381,Temple University,USA,133,272,553,218,326
+382,University of Milan - Bicocca,Italy,17,367,567,218,390
+383,University of Turku,Finland,3,367,531,218,320
+384,Chonnam National University,South Korea,10,367,547,218,405
+385,University of Lorraine,France,16,216,213,190,311
+386,National Chiao Tung University,Taiwan,3,367,206,218,240
+387,Catholic University of the Sacred Heart,Italy,18,367,555,218,424
+388,"University at Albany, SUNY",USA,134,180,567,165,411
+389,Xi'an Jiaotong University,China,13,367,154,218,271
+390,Ewha Womans University,South Korea,11,367,567,218,462
+391,Jilin University,China,14,220,338,218,239
+392,Tokyo Medical and Dental University,Japan,15,367,567,218,473
+393,Scuola Normale Superiore di Pisa,Italy,19,263,567,61,548
+394,University of Central Florida,USA,135,367,501,218,381
+395,Innsbruck Medical University,Austria,4,367,567,218,469
+396,Beijing Normal University,China,15,57,567,218,363
+397,Polytechnic University of Milan,Italy,20,103,181,191,358
+398,University of Seville,Spain,10,367,564,218,339
+399,University of Nebraska Medical Center,USA,136,367,567,218,463
+400,Huazhong University of Science and Technology,China,16,367,282,218,219
+401,Kyung Hee University,South Korea,12,245,495,218,380
+402,Chalmers University of Technology,Sweden,9,361,311,218,367
+403,Brigham Young University,USA,137,298,361,218,498
+404,University of Campinas,Brazil,3,367,567,218,295
+405,University of Bath,United Kingdom,34,367,368,218,388
+406,Saint Petersburg State University,Russia,3,47,250,218,621
+407,National Tsing Hua University,Taiwan,4,262,520,218,238
+408,University of Twente,Netherlands,12,367,511,218,343
+409,University of Alabama - Tuscaloosa,USA,138,325,140,218,511
+410,Harbin Institute of Technology,China,17,367,244,218,241
+411,University of Verona,Italy,21,367,567,218,508
+412,Oklahoma State University–Stillwater,USA,139,239,153,218,447
+413,Shandong University,China,18,367,437,218,213
+414,George Mason University,USA,140,367,567,98,450
+415,Wuhan University,China,19,367,258,218,274
+416,Swedish University of Agricultural Sciences,Sweden,10,146,567,218,393
+417,Concordia University,Canada,19,367,99,218,545
+418,Chiba University,Japan,16,367,567,218,361
+419,Kumamoto University,Japan,17,308,353,218,495
+420,Tongji University,China,20,153,115,218,346
+421,Aalto University,Finland,4,367,224,218,336
+422,Chonbuk National University,South Korea,13,367,567,218,507
+423,Peking Union Medical College,China,21,367,567,218,324
+424,Georgia Regents University,USA,141,367,567,218,482
+425,University of Chile,Chile,2,242,173,218,418
+426,Lancaster University,United Kingdom,35,367,360,218,364
+427,Vienna University of Technology,Austria,5,363,350,218,377
+428,University of Denver,USA,142,312,101,218,901
+429,University of Arkansas for Medical Sciences,USA,143,367,567,218,501
+430,Grenoble Institute of Technology,France,17,144,567,188,328
+431,University of Granada,Spain,11,367,567,218,303
+432,University of Modena and Reggio Emilia,Italy,22,367,567,218,435
+433,Ajou University,South Korea,14,367,426,218,646
+434,Gyeongsang National University,South Korea,15,367,567,218,633
+435,Technical University of Madrid,Spain,12,215,212,218,470
+436,University College Cork,Ireland,3,367,430,218,426
+437,Loyola University Chicago,USA,144,367,366,218,522
+438,Central South University,China,22,367,131,218,366
+439,South China University of Technology,China,23,367,266,218,347
+440,Polytechnic University of Valencia,Spain,13,367,567,218,386
+441,West Virginia University,USA,145,328,178,218,441
+442,University of Tampere,Finland,5,367,297,218,526
+443,Southeast University,China,24,168,488,218,369
+444,Miami University,USA,146,367,102,218,715
+445,University of Dayton,USA,147,348,90,218,988
+446,University of Siena,Italy,23,367,482,218,420
+447,University of Oulu,Finland,6,275,369,218,432
+448,Indian Institute of Science,India,3,367,332,218,315
+449,Macquarie University,Australia,9,367,304,218,391
+450,University of Rostock,Germany,35,364,567,218,443
+451,Jagiellonian University,Poland,1,367,567,218,403
+452,Pusan National University,South Korea,16,367,401,218,398
+453,University of Strathclyde,United Kingdom,36,367,216,218,389
+454,"University of Nevada, Reno",USA,148,367,364,218,542
+455,University of Saskatchewan,Canada,20,336,278,218,335
+456,University of Parma,Italy,24,367,356,218,438
+457,Kanazawa University,Japan,18,367,416,218,474
+458,Eötvös Loránd University,Hungary,1,89,567,116,559
+459,Aristotle University of Thessaloniki,Greece,2,367,567,218,340
+460,Ohio University,USA,149,205,174,218,590
+461,University of Iceland,Iceland,1,367,567,218,612
+462,University of Warsaw,Poland,2,118,562,150,409
+463,Syracuse University,USA,150,138,221,218,453
+464,Bielefeld University,Germany,36,367,567,218,480
+465,Juntendo University,Japan,19,367,567,218,653
+466,University of Wyoming,USA,151,367,230,218,534
+467,University of Wollongong,Australia,10,367,269,218,431
+468,Niigata University,Japan,20,367,285,218,527
+469,Texas Tech University (TTU),USA,152,367,184,218,455
+470,Middle East Technical University,Turkey,1,367,120,218,550
+471,École normale supérieure de Lyon,France,18,367,567,135,481
+472,Brunel University,United Kingdom,37,367,236,218,497
+473,Nihon University,Japan,21,301,565,218,599
+474,Osaka City University,Japan,22,108,414,218,484
+475,University of Rennes 1,France,19,367,567,218,351
+476,University of Oklahoma Health Sciences Center,USA,153,367,567,218,580
+477,East China University of Science and Technology,China,25,367,567,218,423
+478,University of KwaZulu-Natal,South Africa,4,367,148,218,562
+479,Sichuan University,China,26,367,563,218,269
+480,Illinois Institute of Technology,USA,154,274,114,218,784
+481,Tokyo University of Science,Japan,23,367,567,218,530
+482,"University of Science, Malaysia",Malaysia,1,367,567,218,669
+483,Clemson University,USA,155,367,535,218,433
+484,University of Zaragoza,Spain,14,366,408,218,342
+485,University of the Basque Country,Spain,15,367,567,218,318
+486,Nagasaki University,Japan,24,299,214,218,614
+487,Technical University of Dortmund,Germany,37,367,567,218,459
+488,University of Hawaii at Manoa,USA,156,367,435,153,448
+489,University of Nebraska Omaha,USA,157,367,365,218,704
+490,University of Konstanz,Germany,38,367,567,218,475
+491,Panjab University,India,4,333,167,218,720
+492,University of Hanover,Germany,39,367,485,218,434
+493,"University of Maryland, Baltimore County",USA,158,367,567,218,587
+494,University of Newcastle,Australia,11,367,567,218,408
+495,University of Ulsan,South Korea,17,367,436,218,421
+496,Renmin University of China,China,27,367,100,218,965
+497,Martin Luther University of Halle-Wittenberg,Germany,40,358,567,210,394
+498,University of Malaya,Malaysia,2,367,138,218,572
+499,University of Savoy,France,20,367,567,218,490
+500,University of Udine,Italy,25,367,567,218,600
+501,Tokyo Metropolitan University,Japan,25,367,415,218,593
+502,University of Sherbrooke,Canada,21,367,567,218,454
+503,University of Brescia,Italy,26,367,567,218,585
+504,University of Ljubljana,Slovenia,1,367,567,218,341
+505,University of Nice Sophia Antipolis,France,21,266,567,218,451
+506,University of Hull,United Kingdom,38,305,253,162,602
+507,University of Coimbra,Portugal,3,359,567,218,415
+508,Creighton University,USA,159,367,567,218,824
+509,Georgia State University,USA,160,367,405,218,449
+510,University of Wisconsin–Milwaukee,USA,161,229,248,218,516
+511,Catholic University of Korea,South Korea,18,367,567,218,576
+512,University of Tokushima,Japan,26,107,567,218,643
+513,Yokohama City University,Japan,27,367,231,218,685
+514,Lanzhou University,China,28,367,567,218,350
+515,University of Crete,Greece,3,367,567,218,491
+516,SUNY Downstate Medical Center,USA,162,367,567,155,756
+517,University of Potsdam,Germany,41,367,567,218,485
+518,Yokohama National University,Japan,28,88,217,135,909
+519,New Mexico State University,USA,163,367,432,218,711
+520,University of Bayreuth,Germany,42,367,567,218,457
+521,Bar-Ilan University,Israel,6,280,392,218,404
+522,University of Mississippi - Oxford Campus,USA,164,367,567,218,508
+523,University of Tasmania,Australia,12,367,567,218,429
+524,Graduate University for Advanced Studies,Japan,29,367,567,218,613
+525,University of Surrey,United Kingdom,39,217,295,218,419
+526,Federal University of Minas Gerais,Brazil,4,367,425,218,417
+527,University of Tromsø - The Arctic University of Norway,Norway,4,367,567,218,493
+528,University of Palermo,Italy,27,367,567,218,452
+529,Shinshu University,Japan,30,367,517,218,594
+530,University of Science and Technology Beijing,China,29,367,121,218,542
+531,University of Catania,Italy,28,213,567,218,438
+532,Mahidol University,Thailand,2,367,567,218,476
+533,University of Canterbury,New Zealand,3,190,195,218,569
+534,Indian Institute of Technology Madras,India,5,367,147,218,523
+535,University of Bremen,Germany,43,367,567,218,466
+536,Otto-von-Guericke University Magdeburg,Germany,44,367,567,218,486
+537,University of Tartu,Estonia,1,365,567,218,586
+538,University of Windsor,Canada,22,367,133,218,764
+539,University of Nantes,France,22,367,567,218,483
+540,"Royal Holloway, University of London",United Kingdom,40,367,567,218,564
+541,James Cook University,Australia,13,367,567,218,505
+542,National Yang-Ming University,Taiwan,5,367,567,218,345
+543,University of Akron,USA,165,367,400,218,656
+544,National Chung Hsing University,Taiwan,6,367,211,218,412
+545,City University London,United Kingdom,41,367,122,218,785
+546,New York Medical College,USA,166,367,567,218,752
+547,Nara Institute of Science and Technology,Japan,31,367,567,218,773
+548,École Centrale Paris,France,23,367,111,218,995
+549,Auburn University,USA,167,367,232,218,472
+550,University of Arkansas - Fayetteville,USA,168,204,345,218,517
+551,University of Zagreb,Croatia,1,367,567,218,553
+552,University of Lübeck,Germany,45,367,567,218,649
+553,Hunan University,China,30,367,291,218,464
+554,University of Missouri–Kansas City,USA,169,311,480,218,634
+555,Tokyo Women's Medical University,Japan,32,367,567,218,787
+556,Montana State University - Bozeman,USA,170,367,477,218,575
+557,University of Aveiro,Portugal,4,367,567,218,413
+558,"National University of Ireland, Galway",Ireland,4,367,567,218,588
+559,University of Oviedo,Spain,16,367,539,218,440
+560,Dongguk University,South Korea,19,367,305,218,927
+561,University of Trento,Italy,29,367,567,218,488
+562,University Lille 1: Sciences and Technologies,France,24,367,567,218,414
+563,Chang Gung University,Taiwan,7,367,567,218,344
+564,National Central University,Taiwan,8,225,567,218,384
+565,Aalborg University,Denmark,5,367,439,218,596
+566,Utah State University,USA,171,166,352,218,564
+567,Baylor University,USA,172,367,293,218,682
+568,Bangor University,United Kingdom,42,260,370,218,622
+569,King Saud University,Saudi Arabia,1,367,182,218,560
+570,University of Cagliari,Italy,30,367,567,218,518
+571,Kent State University,USA,173,367,567,218,610
+572,Central China Normal University,China,31,367,567,218,631
+573,University of Fribourg,Switzerland,8,232,252,218,734
+574,Medical University of Graz,Austria,6,367,567,218,573
+575,Second University of Naples,Italy,31,367,567,218,556
+576,International School for Advanced Studies,Italy,32,367,567,218,623
+577,Tampere University of Technology,Finland,7,367,156,218,816
+578,Inha University,South Korea,20,367,381,218,568
+579,Deakin University,Australia,14,367,424,218,502
+580,National Polytechnic Institute of Toulouse,France,25,367,242,218,486
+581,Sogang University,South Korea,21,367,567,218,806
+582,University of Ioannina,Greece,4,367,567,218,597
+583,Federal University of Rio Grande do Sul,Brazil,5,367,567,218,410
+584,University of Graz,Austria,7,349,453,204,571
+585,University of Montana - Missoula,USA,174,353,567,218,713
+586,East China Normal University,China,32,367,272,218,436
+587,Plymouth University,United Kingdom,43,367,544,218,532
+588,Victoria University of Wellington,New Zealand,4,317,223,218,606
+589,Federal University of São Paulo,Brazil,6,367,567,218,504
+590,Southern Illinois University Carbondale,USA,175,208,533,218,591
+591,University of Alaska Fairbanks,USA,176,367,420,218,642
+592,University of Toledo,USA,177,367,567,218,618
+593,Carleton University,Canada,23,367,538,218,479
+594,Cranfield University,United Kingdom,44,367,176,218,763
+595,Curtin University,Australia,15,367,559,218,425
+596,Indian Institute of Technology Bombay,India,6,367,507,218,521
+597,University of Portsmouth,United Kingdom,45,367,567,218,768
+598,Osaka Prefecture University,Japan,33,367,411,218,688
+599,Nagoya City University,Japan,34,367,333,218,785
+600,LSU Health Sciences Center New Orleans,USA,178,367,567,218,823
+601,Tata Institute of Fundamental Research,India,7,367,567,218,468
+602,Konkuk University,South Korea,22,367,388,218,533
+603,University of La Laguna,Spain,17,367,567,218,514
+604,University of Hertfordshire,United Kingdom,46,367,567,218,792
+605,Florida International University,USA,179,367,567,218,496
+606,University of Rhode Island,USA,180,367,265,218,664
+607,Mississippi State University,USA,181,155,220,218,605
+608,Gunma University,Japan,35,367,567,218,627
+609,University of New Orleans,USA,182,367,567,218,944
+610,"Putra University, Malaysia",Malaysia,3,367,567,218,860
+611,Memorial University of Newfoundland,Canada,24,367,567,218,552
+612,Universidade Nova de Lisboa,Portugal,5,367,567,218,506
+613,Griffith University,Australia,16,367,567,218,436
+614,Indian Institute of Technology Kharagpur,India,8,367,242,218,500
+615,Soochow University (Suzhou),China,33,367,567,218,396
+616,Texas A&M Health Science Center,USA,183,367,567,218,672
+617,Semmelweis University,Hungary,2,367,567,218,650
+618,Lille 2 University of Health and Law,France,26,367,567,218,821
+619,Kagoshima University,Japan,36,367,281,218,733
+620,Flinders University,Australia,17,122,567,218,518
+621,Queensland University of Technology,Australia,18,367,567,218,477
+622,Tokai University,Japan,37,367,567,218,721
+623,Istanbul University,Turkey,2,253,386,218,684
+624,Tokyo University of Agriculture and Technology,Japan,38,367,567,218,641
+625,Louisiana Tech University,USA,184,367,197,218,969
+626,University of Texas at Arlington,USA,185,367,567,218,492
+627,China Agricultural University,China,34,367,534,218,407
+628,Chungnam National University,South Korea,23,367,567,218,470
+629,University of Minho,Portugal,6,367,567,218,588
+630,"University of Eastern Piedmont Amedeo Avogadro""""",Italy,33,367,567,218,693
+631,Open University (UK),United Kingdom,47,367,567,218,616
+632,University of Essex,United Kingdom,48,119,358,218,694
+633,Paris-Est Créteil Val-de-Marne University,France,27,367,406,218,732
+634,Hacettepe University,Turkey,3,367,567,218,658
+635,State University of New York Upstate Medical University,USA,186,367,567,218,774
+636,Braunschweig University of Technology,Germany,46,226,567,218,551
+637,University of Salamanca,Spain,18,367,491,218,544
+638,Indian Institute of Technology Roorkee,India,9,367,395,218,839
+639,Örebro University,Sweden,11,367,529,218,816
+640,Northeast Normal University,China,35,367,567,218,678
+641,University of Patras,Greece,5,367,567,218,510
+642,Beijing University of Chemical Technology,China,36,367,536,218,558
+643,Northern Illinois University,USA,187,367,284,218,669
+644,Rovira i Virgili University,Spain,19,367,567,218,555
+645,La Trobe University,Australia,19,367,457,218,536
+646,Warsaw University of Technology,Poland,3,344,545,218,696
+647,Binghamton University,USA,188,367,263,218,710
+648,Shizuoka University,Japan,39,367,476,218,834
+649,Hong Kong Baptist University,Hong Kong,6,367,516,218,592
+650,Albany Medical College,USA,189,171,567,218,893
+651,Ehime University,Japan,40,367,514,218,619
+652,University of Los Andes (Colombia),Colombia,1,367,189,218,898
+653,Polytechnic University of Turin,Italy,34,367,567,218,465
+654,University of Burgundy,France,28,224,567,218,513
+655,University of Idaho,USA,190,367,567,218,664
+656,Old Dominion University,USA,191,367,567,218,719
+657,Yamaguchi University,Japan,41,367,567,218,753
+658,Massey University,New Zealand,5,367,496,218,570
+659,Donghua University,China,37,367,567,218,805
+660,University of the Balearic Islands,Spain,20,367,567,218,629
+661,Portland State University,USA,192,367,245,218,800
+662,Marche Polytechnic University,Italy,35,367,567,218,688
+663,University of Québec at Montreal,Canada,25,367,422,218,537
+664,"UNESP, São Paulo State University",Brazil,7,367,567,218,356
+665,Loma Linda University,USA,193,367,567,218,848
+666,University of Toyama,Japan,42,367,307,218,685
+667,University of Debrecen,Hungary,3,367,567,218,687
+668,"University of Maine, Orono",USA,194,345,567,218,788
+669,Graz University of Technology,Austria,8,367,567,218,677
+670,Gifu University,Japan,43,367,567,218,701
+671,University of Jyväskylä,Finland,8,367,525,218,456
+672,University of Paris 13,France,29,367,567,218,669
+673,University of Girona,Spain,21,367,567,218,662
+674,Keele University,United Kingdom,49,367,567,218,659
+675,University of Poitiers,France,30,255,567,148,636
+676,University of Insubria,Italy,36,367,567,218,705
+677,Wuhan University of Technology,China,38,367,499,218,738
+678,University of Pretoria,South Africa,5,367,262,218,620
+679,Banaras Hindu University,India,10,243,260,218,754
+680,University of L'Aquila,Italy,37,367,567,218,655
+681,University of Alicante,Spain,22,367,567,218,666
+682,American University of Beirut,Lebanon,1,114,247,218,915
+683,University of Ulster,United Kingdom,50,367,567,218,747
+684,Shanghai University,China,39,367,567,218,494
+685,Comenius University in Bratislava,Slovak Republic,1,367,567,218,707
+686,University of Vigo,Spain,23,367,567,218,577
+687,"University of Nevada, Las Vegas",USA,195,367,448,218,640
+688,Swinburne University of Technology,Australia,20,367,567,218,654
+689,Tilburg University,Netherlands,13,367,289,218,566
+690,University of Messina,Italy,38,367,567,218,608
+691,Kaiserslautern University of Technology,Germany,47,367,522,218,679
+692,University of Kent,United Kingdom,51,367,433,218,625
+693,University of Málaga,Spain,24,367,567,218,660
+694,Loughborough University,United Kingdom,52,367,567,218,512
+695,National Technical University of Athens,Greece,6,187,567,218,514
+696,Liverpool John Moores University,United Kingdom,53,367,567,218,723
+697,Sharif University of Technology,Iran,1,116,567,218,563
+698,"Birkbeck, University of London",United Kingdom,54,300,567,218,724
+699,"University François Rabelais, Tours",France,31,201,567,218,667
+700,University of Haifa,Israel,7,367,372,218,535
+701,Roma Tre University,Italy,39,367,567,218,639
+702,Masaryk University,Czech Republic,2,367,567,218,645
+703,University of Salerno,Italy,40,367,567,218,537
+704,King Abdullah University of Science and Technology,Saudi Arabia,2,367,567,126,691
+705,Beihang University,China,40,367,383,218,460
+706,Fuzhou University,China,41,367,399,218,727
+707,Heriot-Watt University,United Kingdom,55,367,335,218,601
+708,China Medical University (Taiwan),Taiwan,9,367,567,218,428
+709,University of Cantabria,Spain,25,367,523,218,603
+710,Rochester Institute of Technology,USA,196,367,431,218,905
+711,Royal College of Surgeons in Ireland,Ireland,5,367,567,218,888
+712,San Francisco State University,USA,197,271,567,218,864
+713,Sapporo Medical University,Japan,44,367,567,218,975
+714,Indian Institute of Technology Kanpur,India,11,174,503,218,561
+715,Johannes Kepler University of Linz,Austria,9,367,378,218,742
+716,Czech Technical University in Prague,Czech Republic,3,347,567,218,673
+717,Marquette University,USA,198,367,201,218,912
+718,Missouri University of Science and Technology,USA,199,367,246,218,718
+719,Howard University,USA,200,294,567,218,934
+720,Aston University,United Kingdom,56,367,355,218,827
+721,École normale supérieure de Cachan,France,32,121,323,218,895
+722,Jichi Medical University,Japan,45,367,567,218,930
+723,"Rutgers, The State University of New Jersey - Newark",USA,201,367,567,218,832
+724,"Palacký University, Olomouc",Czech Republic,4,367,567,218,739
+725,Ankara University,Turkey,4,367,341,218,743
+726,University of Belgrade,Serbia,1,276,567,218,422
+727,Toho University,Japan,46,367,567,159,836
+728,Kyoto Prefectural University of Medicine,Japan,47,367,567,218,852
+729,Swansea University,United Kingdom,57,367,428,218,523
+730,Université de Namur,Belgium,8,164,464,218,881
+731,University of Szeged,Hungary,4,367,567,205,657
+732,Kitasato University,Japan,48,367,567,218,725
+733,Hasselt University,Belgium,9,367,340,218,829
+734,University of Córdoba (Spain),Spain,26,367,567,218,632
+735,Åbo Akademi University,Finland,9,367,567,218,765
+736,Tottori University,Japan,49,367,343,218,908
+737,Kindai University,Japan,50,367,567,218,680
+738,University of Castilla–La Mancha,Spain,27,367,567,218,627
+739,University of Augsburg,Germany,48,367,567,218,816
+740,"Paul Valéry University, Montpellier III",France,33,367,567,218,837
+741,University of Mons,Belgium,10,367,567,218,812
+742,Istanbul Technical University,Turkey,5,367,440,218,646
+743,"University of Natural Resources and Life Sciences, Vienna",Austria,10,367,567,218,778
+744,National University of La Plata,Argentina,2,367,513,218,546
+745,University of Calabria,Italy,41,367,567,218,583
+746,University of Memphis,USA,202,367,382,218,782
+747,"G. d'Annunzio University, Chieti-Pescara",Italy,42,367,567,218,750
+748,University of Missouri–St. Louis,USA,203,367,371,218,897
+749,Beijing Institute of Technology,China,42,367,567,218,528
+750,University of Évry Val d'Essonne,France,34,367,567,218,996
+751,University of South Australia,Australia,21,367,324,218,604
+752,University of Alabama in Huntsville,USA,204,367,567,218,921
+753,University of Salzburg,Austria,11,367,270,218,933
+754,University of Mississippi Medical Center,USA,205,367,567,218,775
+755,National Research Nuclear University MEPhI,Russia,4,306,567,218,957
+756,Chung-Ang University,South Korea,24,367,461,218,637
+757,Kaohsiung Medical University,Taiwan,10,367,567,218,539
+758,University of Neuchâtel,Switzerland,9,352,567,218,863
+759,University of Yamanashi,Japan,51,367,567,218,869
+760,Yamagata University,Japan,52,367,567,218,775
+761,New Jersey Institute of Technology,USA,206,259,472,218,791
+762,East Carolina University,USA,207,367,394,218,699
+763,University of Hyogo,Japan,53,367,567,218,813
+764,University of Picardie Jules Verne,France,35,367,567,218,826
+765,University of Salento,Italy,43,367,567,218,661
+766,Northern Arizona University,USA,208,367,537,218,939
+767,Miguel Hernández University of Elche,Spain,28,367,567,218,757
+768,University of Tehran,Iran,2,181,567,218,489
+769,Blaise Pascal University,France,36,367,567,192,735
+770,Yeungnam University,South Korea,25,367,417,218,761
+771,Kurume University,Japan,54,367,567,218,986
+772,Institut national des sciences Appliquées de Lyon,France,37,367,567,218,547
+773,Saga University,Japan,55,367,567,218,808
+774,Chongqing University,China,43,367,283,218,630
+775,Jikei University School of Medicine,Japan,56,367,567,218,959
+776,Second Military Medical University,China,44,367,567,218,579
+777,Jawaharlal Nehru Centre for Advanced Scientific Research,India,12,367,567,218,868
+778,"University of North Texas, Denton",USA,209,367,567,218,675
+779,Ege University,Turkey,6,367,567,218,761
+780,Mie University,Japan,57,367,567,218,835
+781,École Polytechnique de Montréal,Canada,26,367,507,218,716
+782,AGH University of Science and Technology,Poland,4,267,279,218,708
+783,University of Electronic Science and Technology of China,China,45,367,308,218,529
+784,University of Stirling,United Kingdom,58,367,357,218,772
+785,University of Greifswald,Germany,49,367,567,211,714
+786,National Polytechnic Institute,Mexico,2,330,567,218,573
+787,Jacobs University Bremen,Germany,50,367,567,218,894
+788,Capital Medical University,China,46,367,567,218,525
+789,Norwegian University of Life Sciences,Norway,5,367,567,218,769
+790,Michigan Technological University,USA,210,341,467,218,794
+791,Vilnius University,Lithuania,1,340,567,218,799
+792,North Dakota State University - Main Campus,USA,211,172,567,218,702
+793,University of Hohenheim,Germany,51,367,567,218,767
+794,University of North Carolina at Charlotte,USA,212,367,310,218,741
+795,Zhengzhou University,China,47,367,427,218,663
+796,Cairo University,Egypt,1,285,469,180,697
+797,University of Caen Lower Normandy,France,38,207,567,218,637
+798,Saitama Medical University,Japan,58,367,567,218,993
+799,University of Murcia,Spain,29,367,567,218,541
+800,Showa University,Japan,59,367,567,218,985
+801,University of Oldenburg,Germany,52,367,567,218,729
+802,Magna Græcia University of Catanzaro,Italy,44,367,567,218,948
+803,National Sun Yat-sen University,Taiwan,11,367,567,218,461
+804,Nanjing University of Science and Technology,China,48,367,331,218,796
+805,University of Concepción,Chile,3,367,567,218,712
+806,Chungbuk National University,South Korea,26,367,567,218,745
+807,Taipei Medical University,Taiwan,12,367,567,218,499
+808,Jaume I University,Spain,30,367,567,218,794
+809,Bowling Green State University,USA,213,367,373,218,910
+810,Nanjing University of Technology,China,49,367,567,218,748
+811,University of New England (Australia),Australia,22,367,251,218,938
+812,Kangwon National University,South Korea,27,367,567,218,706
+813,Inje University,South Korea,28,367,567,218,838
+814,Aberystwyth University,United Kingdom,59,367,567,218,842
+815,"University of Technology, Sydney",Australia,23,367,543,218,580
+816,University of Franche-Comté,France,39,302,567,218,743
+817,University of Sassari,Italy,45,367,567,218,758
+818,Chiang Mai University,Thailand,3,367,550,218,847
+819,Budapest University of Technology and Economics,Hungary,5,256,567,218,740
+820,University of Maribor,Slovenia,2,367,567,218,853
+821,University of Bradford,United Kingdom,60,367,287,218,859
+822,University of Perpignan Via Domitia,France,40,160,567,218,974
+823,Florida Institute of Technology,USA,214,367,567,218,973
+824,University of Brighton,United Kingdom,61,367,567,218,854
+825,University of Massachusetts Boston,USA,215,367,429,218,846
+826,Rio de Janeiro State University,Brazil,8,367,567,218,760
+827,Nagoya Institute of Technology,Japan,60,367,504,218,825
+828,Jiangnan University,China,50,367,567,218,783
+829,Murdoch University,Australia,24,367,527,218,827
+830,"University of Wales, Trinity Saint David",United Kingdom,62,367,567,218,1000
+831,University of Rouen,France,41,362,567,218,700
+832,The Catholic University of America,USA,216,367,407,218,947
+833,Wright State University - Dayton,USA,217,367,567,218,810
+834,Dankook University,South Korea,29,367,567,218,888
+835,Clarkson University,USA,218,367,390,218,981
+836,University of Regina,Canada,27,367,567,218,851
+837,Boğaziçi University,Turkey,7,367,519,218,843
+838,Kōchi University,Japan,61,367,567,218,942
+839,University of Miyazaki,Japan,62,290,567,218,952
+840,University of Electro-Communications,Japan,63,161,567,218,857
+841,University of Valladolid,Spain,31,367,454,218,691
+842,Bilkent University,Turkey,8,367,475,218,781
+843,Dublin City University,Ireland,6,367,567,218,803
+844,University of South Alabama,USA,219,367,567,218,979
+845,Sofia University,Bulgaria,1,254,567,218,814
+846,Ocean University of China,China,51,367,567,218,648
+847,King Fahd University of Petroleum and Minerals,Saudi Arabia,3,367,234,218,934
+848,University of Veterinary Medicine Vienna,Austria,12,367,567,184,872
+849,University of Alcalá,Spain,32,367,567,218,746
+850,Hunter College,USA,220,261,438,218,822
+851,"All India Institute of Medical Sciences, New Delhi",India,13,367,567,218,887
+852,Gazi University,Turkey,9,367,468,218,750
+853,"National University of Ireland, Maynooth",Ireland,7,244,567,218,992
+854,Tehran University of Medical Sciences,Iran,3,367,567,218,771
+855,University of the Ryukyus,Japan,64,367,567,218,922
+856,Florida Atlantic University,USA,221,367,567,218,855
+857,University of Siegen,Germany,53,367,532,218,870
+858,Huazhong Agricultural University,China,52,367,567,218,651
+859,University of Angers,France,42,367,567,218,840
+860,University of Seoul,South Korea,30,367,567,218,989
+861,Brock University,Canada,28,367,567,218,877
+862,Fukuoka University,Japan,65,367,567,218,971
+863,Hamamatsu University School of Medicine,Japan,66,367,567,218,990
+864,Nanjing Normal University,China,53,367,456,218,729
+865,National Chung Cheng University,Taiwan,13,367,567,218,796
+866,Nanjing Agricultural University,China,54,367,567,218,617
+867,University of the Republic (Uruguay),Uruguay,66,367,567,218,814
+868,Sejong University,South Korea,31,367,567,218,788
+869,Makerere University,Uganda,1,367,567,218,882
+870,University of New Brunswick,Canada,29,367,354,218,777
+871,Northeastern University (China),China,55,367,315,218,759
+872,University of Extremadura,Spain,33,367,567,218,766
+873,RMIT University,Australia,25,367,561,218,690
+874,"Royal Veterinary College, University of London",United Kingdom,63,246,567,218,896
+875,Chung Yuan Christian University,Taiwan,14,249,320,218,779
+876,University of Osnabrück,Germany,54,367,567,218,844
+877,Northwest University (China),China,56,367,567,218,904
+878,Chosun University,South Korea,32,367,567,218,942
+879,University of Orléans,France,43,367,524,218,754
+880,Jean Monnet University,France,44,367,567,218,626
+881,École centrale de Lyon,France,45,367,255,218,856
+882,University of Western Sydney,Australia,26,367,567,218,651
+883,Hefei University of Technology,China,57,367,302,218,914
+884,University of Massachusetts Lowell,USA,222,367,528,218,936
+885,Manchester Metropolitan University,United Kingdom,64,367,458,218,941
+886,Nanjing Medical University,China,58,367,567,218,582
+887,Kyoto Institute of Technology,Japan,67,367,567,218,982
+888,Shanghai Normal University,China,59,367,463,218,919
+889,Southwest University,China,60,268,567,218,695
+890,Adam Mickiewicz University in Poznań,Poland,5,150,567,218,675
+891,University of Calcutta,India,14,140,346,209,964
+892,University of Pécs,Hungary,6,367,567,218,962
+893,"Queens College, City University of New York",USA,223,323,374,218,977
+894,University of Lleida,Spain,34,367,567,218,883
+895,Nanjing University of Aeronautics and Astronautics,China,61,367,486,218,709
+896,University of Western Brittany,France,46,367,567,218,840
+897,University of North Carolina at Greensboro,USA,224,367,567,218,899
+898,Pukyong National University,South Korea,33,367,567,218,906
+899,Fourth Military Medical University,China,62,367,567,218,609
+900,University of Fukui,Japan,68,367,567,218,950
+901,University of Southern Mississippi,USA,225,367,567,218,913
+902,University of Mannheim,Germany,55,367,518,218,916
+903,Shimane University,Japan,69,367,567,218,956
+904,China University of Geosciences (Wuhan),China,63,367,558,218,928
+905,University of Thessaly,Greece,7,367,567,218,875
+906,Oakland University,USA,226,367,567,218,888
+907,Wilfrid Laurier University,Canada,30,367,298,218,952
+908,Teikyo University,Japan,70,367,567,218,966
+909,Saitama University,Japan,71,367,349,218,959
+910,Trent University,Canada,31,367,509,218,923
+911,Nicolaus Copernicus University in Toruń,Poland,6,367,567,218,873
+912,Tarbiat Modares University,Iran,4,367,567,218,769
+913,University of North Dakota,USA,227,367,567,218,917
+914,Isfahan University of Technology,Iran,5,367,567,218,682
+915,Fluminense Federal University,Brazil,9,367,313,218,802
+916,National Taiwan University of Science and Technology,Taiwan,15,367,567,218,598
+917,University of Lethbridge,Canada,32,367,567,218,957
+918,Federal University of Santa Catarina,Brazil,10,367,567,218,606
+919,University of Camerino,Italy,46,367,567,218,903
+920,University of Brasília,Brazil,11,367,367,218,807
+921,University of Wrocław,Poland,7,355,567,218,736
+922,University of Basilicata,Italy,47,367,567,218,940
+923,Jadavpur University,India,15,367,515,218,849
+924,South China Normal University,China,64,367,452,218,674
+925,University of Hyderabad,India,16,367,567,218,879
+926,Ritsumeikan University,Japan,72,367,325,218,906
+927,Carlos III University of Madrid,Spain,35,367,567,218,643
+928,University of Cyprus,Cyprus,1,367,567,218,820
+929,University of Texas at El Paso,USA,228,367,442,218,910
+930,University of Cádiz,Spain,36,367,567,218,850
+931,Shahid Beheshti University of Medical Sciences,Iran,6,367,567,218,833
+932,National Taiwan Normal University,Taiwan,16,367,478,218,731
+933,National University of Córdoba,Argentina,3,367,567,218,717
+934,Federal University of Paraná,Brazil,12,367,497,218,697
+935,University of Jaén,Spain,37,367,567,218,920
+936,"University of California, Merced",USA,229,367,567,218,899
+937,University of Waikato,New Zealand,6,367,474,218,945
+938,University of Central Lancashire,United Kingdom,65,367,494,218,946
+939,Federal University of Pernambuco,Brazil,13,367,552,218,749
+940,University of Almería,Spain,38,367,567,218,967
+941,Federal University of São Carlos,Brazil,14,367,567,218,722
+942,Charles Darwin University,Australia,27,367,567,218,931
+943,Yangzhou University,China,65,367,567,218,891
+944,Wrocław University of Technology,Poland,8,367,409,218,798
+945,Hirosaki University,Japan,73,367,505,218,951
+946,National Taiwan Ocean University,Taiwan,17,367,413,218,790
+947,Jiangsu University,China,66,367,556,218,808
+948,Northwestern Polytechnical University,China,67,367,351,218,566
+949,Xiangtan University,China,68,367,384,218,862
+950,United Arab Emirates University,United Arab Emirates,1,367,521,218,994
+951,Gachon University,South Korea,34,367,567,218,918
+952,Hallym University,South Korea,35,367,567,218,884
+953,Harbin Engineering University,China,69,367,567,218,970
+954,Dokuz Eylül University,Turkey,10,367,567,218,931
+955,Jinan University,China,70,367,336,218,793
+956,Shiraz University,Iran,7,367,567,218,865
+957,Third Military Medical University,China,71,367,567,218,737
+958,Amirkabir University of Technology,Iran,8,367,567,218,725
+959,Public University of Navarre,Spain,39,367,567,218,972
+960,Federico Santa María Technical University,Chile,4,367,567,218,955
+961,Federal University of ABC,Brazil,15,367,567,218,929
+962,University of Puerto Rico at Mayagüez,Puerto Rico,1,367,567,218,998
+963,Southern Medical University,China,72,367,567,218,801
+964,University of Silesia,Poland,9,367,567,218,867
+965,Ain Shams University,Egypt,2,367,567,218,875
+966,University of Valenciennes and Hainaut-Cambresis,France,47,367,567,218,866
+967,Chung Shan Medical University,Taiwan,18,367,567,218,727
+968,National University of Colombia,Colombia,2,367,312,218,871
+969,South China Agricultural University,China,73,367,567,218,877
+970,Ibaraki University,Japan,74,367,567,218,999
+971,Fu Jen Catholic University,Taiwan,19,367,446,218,984
+972,Hunan Normal University,China,74,367,567,218,923
+973,Ulsan National Institute of Science and Technology,South Korea,36,367,567,218,880
+974,Federal University of Santa Maria,Brazil,16,367,396,218,954
+975,Shenzhen University,China,75,367,410,218,976
+976,Tianjin Medical University,China,76,367,567,218,885
+977,Beijing University of Technology,China,77,367,567,218,780
+978,University of Reims Champagne-Ardenne,France,48,367,567,218,967
+979,Yuan Ze University,Taiwan,20,367,567,218,923
+980,"University of Chemistry and Technology, Prague",Czech Republic,5,367,567,218,991
+981,University of Limerick,Ireland,8,367,529,218,892
+982,China Medical University (PRC),China,78,367,567,218,804
+983,Feng Chia University,Taiwan,21,367,434,218,902
+984,Zhejiang University of Technology,China,79,367,567,218,858
+985,Novosibirsk State University,Russia,5,167,567,218,819
+986,University of Bucharest,Romania,1,237,567,218,845
+987,Babeș-Bolyai University,Romania,2,367,567,218,874
+988,Mansoura University,Egypt,3,367,567,218,987
+989,University of Pau and Pays de l'Adour,France,49,367,567,218,980
+990,Henan Normal University,China,80,367,567,218,959
+991,Xidian University,China,81,367,542,218,830
+992,Federal University of Bahia,Brazil,17,367,540,218,962
+993,Southwest Jiaotong University,China,82,367,327,218,937
+994,Ryerson University,Canada,33,367,567,218,811
+995,King Abdulaziz University,Saudi Arabia,4,367,449,218,595
+996,University of the Algarve,Portugal,7,367,567,218,926
+997,Alexandria University,Egypt,4,236,566,218,997
+998,Federal University of Ceará,Brazil,18,367,549,218,830
+999,University of A Coruña,Spain,40,367,567,218,886
+1000,China Pharmaceutical University,China,83,367,567,218,861
